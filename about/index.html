@@ -111,14 +111,20 @@
   <nav class="navbar">
     <div class="container navbar-container">
       <a href="../" class="logo">
-        <span class="logo-accent">Champions</span> Damage Calc
+        <span class="logo-accent">Cano Labs</span>
       </a>
-      <ul class="nav-links">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../#projects">Projects</a></li>
+        <li><a href="../calculator/">Damage Calc</a></li>
+        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener" style="color: var(--color-accent); font-weight: 600;">LatAm Hub ↗</a></li>
         <li><a href="../guides/">Guides</a></li>
-        <li><a href="../#features">Features</a></li>
-        <li><a href="../#faq">FAQ</a></li>
-        <li><a href="../#about-contact">About & Contact</a></li>
-        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Web App</a></li>
+        <li><a href="../contact/">Contact</a></li>
+        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Web Calc</a></li>
       </ul>
     </div>
   </nav>
@@ -127,41 +133,34 @@
   <main class="about-container">
     <article class="about-content">
       <h1>About Cano Labs</h1>
-      <div class="subtitle">Built by competitive players for precise battle simulations.</div>
+      <div class="subtitle">Precision software and community infrastructure for competitive Pokémon.</div>
 
       <p>
-        <strong>Cano Labs</strong> is an independent software studio dedicated to creating high-performance tools, utilities, and applications for competitive gaming communities. We specialize in building fast, lightweight, and mathematically accurate software that assists players in preparation, theorycrafting, and live-match decision making.
+        <strong>Cano Labs</strong> is an independent software studio dedicated to creating high-performance tools, utilities, and applications for competitive gaming communities. Founded by active VGC competitors and software engineers, we specialize in building fast, mathematically accurate software that assists players in preparation, theorycrafting, live-match decision making, and circuit participation.
       </p>
 
-      <h2>Our Core Mission</h2>
+      <h2>Our Ecosystem</h2>
       <p>
-        In competitive Pokémon VGC, battles are often decided by single-digit damage percentages or precise speed tiers. While general-purpose calculators exist, specialized formats require custom calculations. 
-      </p>
-      <p>
-        Our mission with the <strong>VGC Damage Calculator for Pokémon Champions</strong> is to provide a dedicated, optimized interface that natively supports the unique mechanics of the Champions league. Rather than manually translating stats or modifying source code, we built an engine that runs the calculations directly using the format's bespoke rules.
-      </p>
-
-      <h2>Why Pokémon Champions?</h2>
-      <p>
-        The Pokémon Champions format represents a significant shift from standard VGC rules:
+        Cano Labs maintains two core flagship initiatives:
       </p>
       <ul>
-        <li><strong>Stat Points (SP) Engine:</strong> IVs/EVs are replaced with a direct allocation of 66 Stat Points.</li>
-        <li><strong>Bespoke Limits:</strong> A cap of 32 SP per single stat ensures players make critical trade-offs between bulk and offense.</li>
-        <li><strong>Dynamic Mega Evolutions:</strong> Instant evaluation of stats, typings, and abilities for Mega-evolved forms.</li>
+        <li>
+          <strong><a href="../calculator/">VGC Damage Calculator for Pokémon Champions:</a></strong> A bespoke damage calculation engine built specifically for the Champions league. It natively supports the 66 Stat Points (SP) allocation rules, 32 SP caps, dynamic Mega Evolutions, and runs 100% offline via native iOS and Android applications.
+        </li>
+        <li>
+          <strong><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub:</a></strong> The unified competitive platform for Pokémon VGC in Latin America (Chile, Brazil, Mexico, Peru, and Argentina). Centralizing tournament discovery, official Championship Points (CP) tracking, player rankings, Open Team Sheet (OTS) generation, and verified Tournament Organizer (TO) portals.
+        </li>
       </ul>
-      <p>
-        Because these rule modifications fundamentally alter damage calculations, standard online VGC tools produce inaccurate values. Our tool solves this problem, providing 100% accurate results instantly.
-      </p>
 
-      <h2>Our Team & Technical Focus</h2>
+      <h2>Our Engineering Standards</h2>
       <p>
-        We are a small team of software developers and active VGC players. Our combined experience guides our design principles:
+        Our combined experience on tournament stages guides our technical philosophy:
       </p>
       <ul>
-        <li><strong>Performance First:</strong> Battle timers are short. The web and mobile apps are optimized for minimal bundle sizes and immediate load times.</li>
-        <li><strong>Offline Accessibility:</strong> Tournament halls often have poor network reception. The iOS and Android applications function entirely offline.</li>
-        <li><strong>Feedback & Community Driven:</strong> We regularly update our calculations to reflect mechanics updates and bug fixes reported by the community.</li>
+        <li><strong>Mathematical Precision:</strong> In competitive VGC, single-digit rolls and kicker tables decide qualifications. We verify all formulas against actual game code and official Play! Pokémon rules.</li>
+        <li><strong>Offline Accessibility:</strong> Tournament halls often suffer from cellular congestion. Our calculation tools operate without relying on network connectivity.</li>
+        <li><strong>Performance First:</strong> Battle timers and tournament prep require immediacy. We optimize for lean bundles, sub-second loads, and zero tracking bloat.</li>
+        <li><strong>Community & Circuit Driven:</strong> We work directly with grassroots Tournament Organizers and community leaders across Latin America to provide open, accessible infrastructure.</li>
       </ul>
 
       <p>
@@ -174,22 +173,41 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-logo">
-        <span>Champions</span> Damage Calc
+        <a href="../" style="color: inherit; text-decoration: none;"><span style="color: var(--color-primary);">Cano Labs</span></a> · Competitive Pokémon Software
       </div>
       <ul class="footer-links">
+        <li><a href="../#projects">Projects</a></li>
+        <li><a href="../calculator/">Damage Calc</a></li>
+        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub</a></li>
         <li><a href="../guides/">Guides</a></li>
-        <li><a href="../#features">Features</a></li>
-        <li><a href="../#faq">FAQ</a></li>
         <li><a href="../about/">About Us</a></li>
         <li><a href="../contact/">Contact</a></li>
         <li><a href="../terms/">Terms of Service</a></li>
         <li><a href="../privacy/">Privacy Policy</a></li>
       </ul>
       <p class="footer-disclaimer">
-        Disclaimer: This calculator is an unofficial tool and is not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
+        Disclaimer: Cano Labs tools are unofficial and not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
       </p>
     </div>
   </footer>
 
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    if (navToggle && navLinks) {
+      navToggle.addEventListener('click', () => {
+        const isActive = navLinks.classList.toggle('active');
+        navToggle.classList.toggle('active');
+        navToggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+      });
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          navToggle.classList.remove('active');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  </script>
 </body>
 </html>

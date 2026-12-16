@@ -6,33 +6,29 @@
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   
   <!-- Primary SEO Metadata -->
-  <title>VGC Damage Calculator for Pokémon Champions</title>
-  <meta name="description" content="A dedicated damage calculator for the Pokémon Champions competitive format. Adjust Stat Points, import Showdown sets, and check Mega Evolutions.">
-  <meta name="keywords" content="VGC damage calculator, Pokémon Champions damage calculator, Champions VGC calculator, Pokémon damage calculator, Showdown set import, Mega Evolution damage calculator, Pokémon Champions stats">
+  <title>Cano Labs - Competitive Pokémon Software & Infrastructure</title>
+  <meta name="description" content="Cano Labs builds precision tools, battle simulation engines, and tournament circuit infrastructure for competitive Pokémon, including the Champions Damage Calculator and LatAm VGC Hub.">
+  <meta name="keywords" content="Cano Labs, Pokémon Champions, VGC Damage Calculator, LatAm VGC Hub, competitive Pokémon, Pokémon tournament calendar, Showdown import, OTS generator, Pokémon VGC Latin America">
   <meta name="author" content="thecano">
   <link rel="canonical" href="https://canolabs.dev/">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://canolabs.dev/">
-  <meta property="og:title" content="VGC Damage Calculator for Pokémon Champions">
-  <meta property="og:description" content="A dedicated damage calculator for the Pokémon Champions competitive format. Adjust Stat Points, import Showdown sets, and check Mega Evolutions.">
+  <meta property="og:title" content="Cano Labs - Competitive Pokémon Software & Infrastructure">
+  <meta property="og:description" content="Precision tools, battle simulation engines, and circuit infrastructure for competitive Pokémon. Home of the Champions Damage Calculator and LatAm VGC Hub.">
   <meta property="og:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://canolabs.dev/">
-  <meta property="twitter:title" content="VGC Damage Calculator for Pokémon Champions">
-  <meta property="twitter:description" content="A dedicated damage calculator for the Pokémon Champions competitive format. Adjust Stat Points, import Showdown sets, and check Mega Evolutions.">
+  <meta property="twitter:title" content="Cano Labs - Competitive Pokémon Software & Infrastructure">
+  <meta property="twitter:description" content="Precision tools, battle simulation engines, and circuit infrastructure for competitive Pokémon. Home of the Champions Damage Calculator and LatAm VGC Hub.">
   <meta property="twitter:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Stylesheet & Favicon -->
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/png" href="assets/icon/icon.png">
-
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8239790238615389"
-          crossorigin="anonymous"></script>
 
   <!-- Schema.org JSON-LD Markup -->
   <script type="application/ld+json">
@@ -40,35 +36,37 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://canolabs.dev/#organization",
+        "name": "Cano Labs",
+        "url": "https://canolabs.dev/",
+        "logo": "https://canolabs.dev/assets/icon/icon.png",
+        "description": "Independent software studio engineering precision tools, simulation engines, and tournament infrastructure for competitive Pokémon.",
+        "sameAs": [
+          "https://github.com/canolabs"
+        ]
+      },
+      {
         "@type": "SoftwareApplication",
-        "@id": "https://thecano.github.io/#android-app",
-        "name": "Pokémon Champions Damage Calculator (Android)",
-        "operatingSystem": "Android",
+        "@id": "https://canolabs.dev/calculator/#app",
+        "name": "VGC Damage Calculator for Pokémon Champions",
+        "operatingSystem": "Android, iOS, Web",
         "applicationCategory": "GameApplication",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "124"
-        },
-        "downloadUrl": "https://play.google.com/store/apps/details?id=io.github.thecano.mobile_vgc_damage_calculator"
+        "url": "https://canolabs.dev/calculator/",
+        "author": {
+          "@id": "https://canolabs.dev/#organization"
+        }
       },
       {
         "@type": "WebApplication",
-        "@id": "https://thecano.github.io/#web-app",
-        "name": "Pokémon Champions Damage Calculator (Web)",
-        "applicationCategory": "GameApplication",
-        "browserRequirements": "Requires HTML5 compatible browser",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://calc.canolabs.dev/"
+        "@id": "https://latam-vgc-hub.canolabs.dev/#app",
+        "name": "LatAm VGC Hub",
+        "applicationCategory": "SportsApplication, GameApplication",
+        "url": "https://latam-vgc-hub.canolabs.dev",
+        "description": "The unified competitive Pokémon VGC platform for Latin America with tournament calendar, CP tracking, and OTS generation.",
+        "author": {
+          "@id": "https://canolabs.dev/#organization"
+        }
       }
     ]
   }
@@ -79,216 +77,277 @@
   <!-- NAVBAR -->
   <nav class="navbar">
     <div class="container navbar-container">
-      <a href="#" class="logo">
-        <span class="logo-accent">Champions</span> Damage Calc
+      <a href="./" class="logo">
+        <span class="logo-accent">Cano Labs</span>
       </a>
-      <ul class="nav-links">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#standards">Standards</a></li>
         <li><a href="guides/">Guides</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#about-contact">About & Contact</a></li>
-        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Web App</a></li>
+        <li><a href="about/">About</a></li>
+        <li><a href="contact/">Contact</a></li>
+        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Damage Calc</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- HERO SECTION -->
-  <header class="container hero-split">
-    <div class="hero-content">
-      <h1 class="hero-title">
-        The Pokémon Champions <br>
-        <span style="color: var(--color-primary);">Damage Calculator</span>
-      </h1>
-      <p class="hero-subtitle">
-        A fast, lightweight tool built for the Champions competitive format. Compute damage rolls, configure double-targeting spreads, and toggle Mega Evolutions instantly.
-      </p>
-      <div class="cta-group">
-        <a href="https://calc.canolabs.dev/" class="btn btn-primary">
-          Launch Web App
-        </a>
-        <div class="store-badges">
-          <a href="https://apps.apple.com/us/app/vgc-damage-calc-for-champions/id6780572378" class="store-badge-link" target="_blank" rel="noopener">
-            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="badge-apple">
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=io.github.thecano.mobile_vgc_damage_calculator" class="store-badge-link" target="_blank" rel="noopener">
-            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="badge-google">
-          </a>
-        </div>
-      </div>
+  <!-- STUDIO HERO SECTION -->
+  <header class="container studio-hero">
+    <div class="studio-tag">
+      <span class="studio-tag-pulse"></span>
+      Cano Labs · Software Studio
     </div>
-
-    <!-- Real phone screenshot mockup -->
-    <div class="phone-mockup">
-      <img src="assets/screenshots/01_calculator_matchup.png" alt="Pokémon Champions Damage Calculator Matchup Screen">
+    <h1 class="studio-hero-title">
+      Precision Software for <br>
+      <span style="color: var(--color-primary);">Competitive Pokémon</span>
+    </h1>
+    <p class="studio-hero-subtitle">
+      We engineer format-accurate battle simulation engines, regional circuit infrastructure, and offline-first utilities built for competitive players and tournament organizers.
+    </p>
+    <div class="studio-hero-ctas">
+      <a href="#projects" class="btn btn-primary">
+        Explore Flagship Projects ↓
+      </a>
+      <a href="guides/" class="btn btn-secondary">
+        Browse Format Guides →
+      </a>
     </div>
   </header>
 
-  <!-- FEATURES SHOWCASE (ASYMMETRIC) -->
-  <section class="feature-showcase" id="features">
+  <!-- FLAGSHIP PROJECTS SECTION -->
+  <section class="section projects-section" id="projects">
     <div class="container">
-      
-      <!-- Showcase Row 1: Stat Points Engine -->
-      <div class="showcase-row">
-        <div class="showcase-content">
-          <span class="showcase-label">Calculation Engine</span>
-          <h2>Designed for Champions Stat Rules</h2>
-          <p class="showcase-desc">
-            Calculate your exact stats using the game's stat formulas. Fully tailored to Pokémon Champions, the engine supports up to 32 Stat Points (SP) per single stat, with a global budget limit of 66 points across your entire build. Input your points and natural boosts, and view your true stats instantly.
-          </p>
-        </div>
+      <div class="section-header-center">
+        <span class="section-label">Ecosystem Portfolio</span>
+        <h2>Our Flagship Projects</h2>
+        <p>Software designed specifically to address the nuances of modern competitive Pokémon play and tournament operations.</p>
+      </div>
+
+      <div class="projects-grid">
         
-        <div class="showcase-visual">
-          <div class="stat-points-list">
-            <div class="stat-item">
-              <span class="stat-label">Attack</span>
-              <div class="stat-points-display">
-                <span class="stat-point-tag">32 SP (Max)</span>
-                <span class="stat-value">197</span>
-              </div>
-            </div>
-            <div class="stat-item">
-              <span class="stat-label">Speed</span>
-              <div class="stat-points-display">
-                <span class="stat-point-tag">18 SP</span>
-                <span class="stat-value">178</span>
-              </div>
-            </div>
-            <div class="stat-item">
-              <span class="stat-label">Defense</span>
-              <div class="stat-points-display">
-                <span class="stat-point-tag">16 SP</span>
-                <span class="stat-value">142</span>
-              </div>
-            </div>
-            <div style="text-align: right; font-size: 0.775rem; color: var(--text-light); margin-top: 4px; font-weight: 500;">
-              Total Allocated: 66 / 66 SP
+        <!-- CARD 1: VGC Damage Calculator -->
+        <article class="project-card project-card-calc">
+          <div class="project-header-top">
+            <span class="project-badge badge-calc">Calculation Engine</span>
+            <span class="project-status">Web · iOS · Android</span>
+          </div>
+
+          <h3 class="project-title">
+            <span>⚔️</span> VGC Damage Calculator
+          </h3>
+          <p class="project-desc">
+            A fast, lightweight calculation engine built specifically for the unique rules of Pokémon Champions. Computes exact damage rolls, allocates 66 Stat Points, and operates completely offline during live tournaments.
+          </p>
+
+          <ul class="project-features">
+            <li class="project-feature-item">
+              <span class="feature-bullet-calc">✓</span>
+              <span><strong>66 Stat Points (SP) Engine:</strong> Custom allocation math replacing EVs/IVs with up to 32 SP per stat.</span>
+            </li>
+            <li class="project-feature-item">
+              <span class="feature-bullet-calc">✓</span>
+              <span><strong>Dynamic Mega Evolutions:</strong> Instant stat, typing, and ability toggles during damage simulations.</span>
+            </li>
+            <li class="project-feature-item">
+              <span class="feature-bullet-calc">✓</span>
+              <span><strong>Double-Targeting & Showdown Import:</strong> Combined rolls and one-tap clipboard set imports.</span>
+            </li>
+            <li class="project-feature-item">
+              <span class="feature-bullet-calc">✓</span>
+              <span><strong>4.9★ Offline Mobile Apps:</strong> Standalone iOS and Android apps that require zero tournament hall Wi-Fi.</span>
+            </li>
+          </ul>
+
+          <div class="project-platforms">
+            <span class="platform-pill">Web App</span>
+            <span class="platform-pill">iOS App Store</span>
+            <span class="platform-pill">Google Play</span>
+            <span class="platform-pill">Pokémon Champions</span>
+            <span class="platform-pill">Offline Ready</span>
+          </div>
+
+          <div class="project-actions">
+            <a href="https://calc.canolabs.dev/" class="btn btn-primary">
+              Launch Web Calculator ↗
+            </a>
+            <div class="project-actions-row">
+              <a href="calculator/" class="btn btn-secondary">
+                View Mobile Apps & Features →
+              </a>
             </div>
           </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Showcase Row 2: Secondary Highlights Grid -->
-      <div class="showcase-row">
-        <div class="showcase-visual">
-          <div class="grid-features">
-            <div class="grid-feature-item">
-              <h4>Mega Evolution Support</h4>
-              <p>Instantly toggle Mega forms to view updated typing, updated base stats, and updated abilities, keeping your calculation flow fast.</p>
-            </div>
-            <div class="grid-feature-item">
-              <h4>Clipboard Showdown Import</h4>
-              <p>Copy a single Pokémon set from the Showdown builder. The calculator detects the format and automatically populates stats and moves on launch.</p>
-            </div>
-            <div class="grid-feature-item">
-              <h4>Double Targeting</h4>
-              <p>Target a single opponent with two moves from your active Pokémon slots. The tool calculates their combined rolls and displays your total KO probability.</p>
-            </div>
-            <div class="grid-feature-item">
-              <h4>Quick Benchmarks</h4>
-              <p>Bookmark specific damage calculations or defensive spreads to access them instantly when laddering or playing under tournament timers.</p>
+        <!-- CARD 2: LatAm VGC Hub -->
+        <article class="project-card project-card-hub">
+          <div class="project-header-top">
+            <span class="project-badge badge-hub">Circuit Platform</span>
+            <span class="project-status">Latin America · ES / PT</span>
+          </div>
+
+          <h3 class="project-title">
+            <span>🏆</span> LatAm VGC Hub
+          </h3>
+          <p class="project-desc">
+            The unified competitive VGC platform for Latin America. Centralizes tournament discovery, official Championship Points (CP) tracking, player leaderboards, and Open Team Sheet (OTS) generation for players and Tournament Organizers.
+          </p>
+
+          <ul class="project-features">
+            <li class="project-feature-item">
+              <span class="feature-bullet-hub">✓</span>
+              <span><strong>Tournament Calendar:</strong> Filter premier challenges, midseason showdowns, regionals, and grassroots cups.</span>
+            </li>
+            <li class="project-feature-item">
+              <span class="feature-bullet-hub">✓</span>
+              <span><strong>CP Leaderboards & Kickers:</strong> Automated Play! Pokémon kicker point calculations and verified rankings.</span>
+            </li>
+            <li class="project-feature-item">
+              <span class="feature-bullet-hub">✓</span>
+              <span><strong>Printable OTS Generator:</strong> Showdown parser exporting official Play! Pokémon team sheets.</span>
+            </li>
+            <li class="project-feature-item">
+              <span class="feature-bullet-hub">✓</span>
+              <span><strong>Organizer (TO) Portal:</strong> Dedicated result submission and admin verification system for regional organizers.</span>
+            </li>
+          </ul>
+
+          <div class="project-platforms">
+            <span class="platform-pill">Web Platform</span>
+            <span class="platform-pill">Astro 5 + React</span>
+            <span class="platform-pill">Play! Pokémon OTS</span>
+            <span class="platform-pill">Chile · Brazil · Mexico · Peru · Argentina</span>
+          </div>
+
+          <div class="project-actions">
+            <a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener" class="btn btn-primary" style="background-color: var(--color-accent);">
+              Explore LatAm VGC Hub ↗
+            </a>
+            <div class="project-actions-row">
+              <a href="https://latam-vgc-hub.canolabs.dev/calendar" target="_blank" rel="noopener" class="btn btn-secondary">
+                View Calendar
+              </a>
+              <a href="https://latam-vgc-hub.canolabs.dev/teamsheet" target="_blank" rel="noopener" class="btn btn-secondary">
+                OTS Generator
+              </a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="showcase-content">
-          <span class="showcase-label">Built for Play</span>
-          <h2>A Modern Interface for Fast Battles</h2>
-          <p class="showcase-desc">
-            In competitive Pokémon Champions battles, you don't have time to navigate through clunky menus or deal with laggy page refreshes. The web version is fully responsive and optimized for smaller mobile screens, while the native Android application operates entirely offline so you can calculate your plays during live regional tournaments. The interface is localized in all languages supported by the game.
-          </p>
-        </div>
       </div>
-
-      <!-- Showcase Row 3: Offline Capability -->
-      <div class="showcase-row">
-        <div class="showcase-content">
-          <span class="showcase-label">Offline Capability</span>
-          <h2>Built for Live Tournament Play</h2>
-          <p class="showcase-desc">
-            No internet connection? No problem. The native Android version stores the entire Pokémon Champions database locally. Run calculations offline in the middle of a tournament hall or while traveling without worrying about cell coverage or battery-draining page reloads.
-          </p>
-        </div>
-        
-        <div class="phone-mockup">
-          <img src="assets/screenshots/01_calculator_matchup.png" alt="Pokémon Champions Damage Calculator Matchup Screen">
-        </div>
-      </div>
-
     </div>
   </section>
 
-  <!-- FAQ SECTION (DOCS-STYLE) -->
-  <section class="section faq-docs" id="faq">
-    <div class="container faq-docs-container">
-      <div class="faq-docs-header">
-        <h2>Frequently Asked Questions</h2>
-        <p>Common questions about the Champions damage calculator engine.</p>
+  <!-- CORE STANDARDS SECTION -->
+  <section class="section values-section" id="standards">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-label">Engineering Principles</span>
+        <h2>Built by Competitors, for Competitors</h2>
+        <p>Our software is guided by the real-world demands of high-stakes competitive matches and live event organizing.</p>
       </div>
-      <div class="faq-docs-list">
-        
-        <div class="faq-docs-item">
-          <h3 class="faq-docs-question">How does the calculator handle Pokémon Champions stat formulas?</h3>
-          <p class="faq-docs-answer">
-            Pokémon Champions removes IVs, replacing them with direct Stat Points (max 32 per stat, 66 global cap). Our calculator applies the formula automatically, letting you allocate SP and select natures to get 100% accurate stats.
+
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">📐</div>
+          <h3>Mathematical Precision</h3>
+          <p>
+            From Champions 66 SP formulas to official Play! Pokémon CP kicker tables, our calculations are verified directly against tournament rules.
           </p>
         </div>
 
-        <div class="faq-docs-item">
-          <h3 class="faq-docs-question">Does this calculator support Mega Evolution?</h3>
-          <p class="faq-docs-answer">
-            Yes. This tool fully supports Mega Evolution stats, types, and abilities, allowing you to compute damage rolls for Mega Pokémon during battle simulations.
+        <div class="value-card">
+          <div class="value-icon">📵</div>
+          <h3>Offline-First Architecture</h3>
+          <p>
+            Convention centers and tournament halls notoriously suffer from cellular congestion. Our native mobile tools function 100% offline.
           </p>
         </div>
 
-        <div class="faq-docs-item">
-          <h3 class="faq-docs-question">How do I import my Pokémon Champions sets from Showdown?</h3>
-          <p class="faq-docs-answer">
-            Simply copy the export text of a Pokémon from your Showdown team builder. When you open the calculator, the tool automatically detects the set in your clipboard and prompts you to import it in a single tap, mapping all stats, moves, item, and ability to your active slot instantly.
+        <div class="value-card">
+          <div class="value-icon">⚡</div>
+          <h3>Zero Bloat & Fast Flow</h3>
+          <p>
+            Battle and turn timers are unforgiving. We prioritize instant clipboard imports, lightweight assets, and keyboard shortcuts over heavy UI fluff.
           </p>
         </div>
 
-        <div class="faq-docs-item">
-          <h3 class="faq-docs-question">Can I use this calculator on my mobile phone during games?</h3>
-          <p class="faq-docs-answer">
-            Absolutely. The web version is built with a fully responsive layout optimized for smaller screens. For the absolute best mobile experience and offline compatibility during tournament play, you can download the native apps on the iOS App Store or Google Play Store.
+        <div class="value-card">
+          <div class="value-icon">🤝</div>
+          <h3>Community Infrastructure</h3>
+          <p>
+            We collaborate directly with Latin American Tournament Organizers and top trainers to build public utilities that strengthen the local circuit.
           </p>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="faq-docs-item">
-          <h3 class="faq-docs-question">Is there an iOS version of the app?</h3>
-          <p class="faq-docs-answer">
-            Yes! You can download the native iOS app directly from the Apple App Store: <a href="https://apps.apple.com/us/app/vgc-damage-calc-for-champions/id6780572378" target="_blank" rel="noopener" style="color: var(--color-primary); text-decoration: underline; font-weight: 500;">VGC Damage Calc for Champions</a>. It features the complete offline calculation engine built specifically for the format's unique stat formulas and competitive rules.
-          </p>
-        </div>
+  <!-- GUIDES & KNOWLEDGE BASE SECTION -->
+  <section class="section guides-home-section" id="guides">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-label">Knowledge Base</span>
+        <h2>Format Guides & Theorycrafting</h2>
+        <p>In-depth technical guides explaining mechanics, stat distributions, and competitive math.</p>
+      </div>
 
+      <div class="guides-grid">
+        <a href="guides/stat-points-guide/" class="guide-card-home">
+          <span>Mechanics</span>
+          <h3>Stat Points (SP) Optimization</h3>
+          <p>Learn how the 66 SP budget functions in Pokémon Champions and how to allocate stat points efficiently across bulk and speed tiers.</p>
+          <div class="read-more">Read Guide →</div>
+        </a>
+
+        <a href="guides/double-targeting-guide/" class="guide-card-home">
+          <span>Battle Math</span>
+          <h3>Double-Targeting KO Probability</h3>
+          <p>Understand how multi-slot attacks combine against a single defender and how damage roll distributions impact your win condition.</p>
+          <div class="read-more">Read Guide →</div>
+        </a>
+
+        <a href="guides/mega-evolution-guide/" class="guide-card-home">
+          <span>Mechanics</span>
+          <h3>Mega Evolution Stat Dynamics</h3>
+          <p>A breakdown of base stat shifts, ability changes, and speed tier adjustments upon Mega Evolving in competitive play.</p>
+          <div class="read-more">Read Guide →</div>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- ABOUT & CONTACT SECTION -->
-  <section class="section about-contact-section" id="about-contact">
+  <section class="section about-contact-section" id="about">
     <div class="container">
       <div class="about-contact-grid">
         <!-- About Card -->
         <div class="about-card">
-          <h2>About the Calculator</h2>
+          <h2>About Cano Labs</h2>
           <p>
-            The Pokémon Champions VGC Damage Calculator is an independent tool designed specifically for the unique mechanics and format rules of Pokémon Champions VGC.
+            <strong>Cano Labs</strong> is an independent software studio founded by competitive Pokémon players and software engineers.
           </p>
           <p>
-            Our tool implements the 66 Stat Points (SP) allocation engine, allowing trainers to input points, select natures, toggle Mega Evolutions, and export Showdown sets seamlessly. Our mission is to provide competitive players with a fast, reliable, and mobile-friendly simulation tool for calculations on the ladder or at live tournaments.
+            Our mission is to empower competitive gaming communities with fast, accurate, and resilient software. Whether you are running damage calculations during a regional match or organizing a local Premier Challenge, our tools are built to make your tournament experience seamless.
+          </p>
+          <p style="margin-top: 1rem;">
+            <a href="about/" style="color: var(--color-primary); font-weight: 600; text-decoration: none;">Learn more about our team and mission →</a>
           </p>
         </div>
 
         <!-- Contact Card -->
         <div class="contact-card">
           <div>
-            <h2>Contact Us</h2>
+            <h2>Get in Touch</h2>
             <p>
-              We want to make this calculator as accurate and helpful as possible. If you find a bug in the calculation formulas, want to request support for a new feature, or have inquiries regarding tournament collaborations, please reach out.
+              Have a feature request, bug report, or want to partner on a tournament collaboration in Latin America?
             </p>
             <p>
-              Our development email is open for community feedback to keep the damage engine up-to-date with meta developments.
+              We actively maintain our software and welcome feedback from competitors and organizers.
             </p>
           </div>
           <div class="contact-email-wrapper">
@@ -310,107 +369,46 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-logo">
-        <span>Champions</span> Damage Calc
+        <span style="color: var(--color-primary);">Cano Labs</span> · Competitive Pokémon Software
       </div>
       <ul class="footer-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="calculator/">Damage Calculator</a></li>
+        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub</a></li>
         <li><a href="guides/">Guides</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#faq">FAQ</a></li>
         <li><a href="about/">About Us</a></li>
         <li><a href="contact/">Contact</a></li>
         <li><a href="terms/">Terms of Service</a></li>
         <li><a href="privacy/">Privacy Policy</a></li>
+        <li><button type="button" class="footer-cookie-btn" data-cookie-settings>Cookie Settings</button></li>
       </ul>
       <p class="footer-disclaimer">
-        Disclaimer: This calculator is an unofficial tool and is not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
+        Disclaimer: Cano Labs tools are unofficial and not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
       </p>
     </div>
   </footer>
 
-
-
-  <!-- Cookie Consent Banner -->
-  <div id="cookie-banner" class="cookie-banner">
-    <div class="cookie-banner-content">
-      <p>We use cookies and third-party advertising services (Google AdSense) to keep this calculator free. By using our site, you consent to our use of cookies and data processing as described in our <a href="privacy/">Privacy Policy</a>.</p>
-    </div>
-    <div class="cookie-banner-buttons">
-      <button id="cookie-accept" class="btn btn-primary cookie-btn">Accept Cookies</button>
-    </div>
-  </div>
-
-  <style>
-    /* Cookie Banner styling to match the site theme */
-    .cookie-banner {
-      position: fixed;
-      bottom: 24px;
-      left: 24px;
-      right: 24px;
-      max-width: 600px;
-      background-color: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: var(--radius-lg);
-      padding: 1.5rem;
-      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
-      z-index: 999;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      transform: translateY(150%);
-      transition: var(--transition-smooth);
-    }
-    .cookie-banner.active {
-      transform: translateY(0);
-    }
-    .cookie-banner-content p {
-      font-size: 0.875rem;
-      line-height: 1.55;
-      color: var(--text-muted);
-    }
-    .cookie-banner-content a {
-      color: var(--color-primary);
-      text-decoration: none;
-      font-weight: 500;
-    }
-    .cookie-banner-content a:hover {
-      text-decoration: underline;
-    }
-    .cookie-banner-buttons {
-      display: flex;
-      gap: 0.75rem;
-      justify-content: flex-end;
-    }
-    .cookie-btn {
-      padding: 0.5rem 1.25rem;
-      font-size: 0.85rem;
-      border-radius: 6px;
-    }
-    @media (min-width: 640px) {
-      .cookie-banner {
-        left: auto;
-        right: 24px;
-        width: 420px;
-      }
-    }
-  </style>
-
   <script>
+    // Mobile Nav Toggle Logic
+    const navToggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    if (navToggle && navLinks) {
+      navToggle.addEventListener('click', () => {
+        const isActive = navLinks.classList.toggle('active');
+        navToggle.classList.toggle('active');
+        navToggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+      });
 
-
-    // Cookie Banner Logic
-    const cookieBanner = document.getElementById('cookie-banner');
-    const cookieAccept = document.getElementById('cookie-accept');
-    if (cookieBanner && cookieAccept) {
-      if (!localStorage.getItem('cookieConsent')) {
-        setTimeout(() => {
-          cookieBanner.classList.add('active');
-        }, 1200);
-      }
-      cookieAccept.addEventListener('click', () => {
-        localStorage.setItem('cookieConsent', 'true');
-        cookieBanner.classList.remove('active');
+      // Close menu when clicking any nav link
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          navToggle.classList.remove('active');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
       });
     }
   </script>
+  <script src="assets/js/consent.js" data-root="./" data-adsense-client="ca-pub-8239790238615389" defer></script>
 </body>
 </html>

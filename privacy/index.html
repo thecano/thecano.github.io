@@ -7,7 +7,7 @@
   
   <!-- Primary SEO Metadata -->
   <title>Privacy Policy - VGC Damage Calc</title>
-  <meta name="description" content="Privacy Policy for VGC Damage Calc. Read details on data processing, Google AdMob, Google AdSense, cookies, and UMP consent settings.">
+  <meta name="description" content="Privacy Policy for VGC Damage Calc (Web, iOS, Android). Details on GDPR, Firebase services, local clipboard import, self-hosted fonts, AdMob, AdSense, and consent controls.">
   <meta name="author" content="thecano">
   <link rel="canonical" href="https://canolabs.dev/privacy/">
 
@@ -15,14 +15,14 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://canolabs.dev/privacy/">
   <meta property="og:title" content="Privacy Policy - VGC Damage Calc">
-  <meta property="og:description" content="Privacy Policy for VGC Damage Calc. Read details on data processing, Google AdMob, Google AdSense, cookies, and UMP consent settings.">
+  <meta property="og:description" content="Privacy Policy for VGC Damage Calc (Web, iOS, Android). Details on GDPR, Firebase services, local clipboard import, self-hosted fonts, AdMob, AdSense, and consent controls.">
   <meta property="og:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary">
   <meta property="twitter:url" content="https://canolabs.dev/privacy/">
   <meta property="twitter:title" content="Privacy Policy - VGC Damage Calc">
-  <meta property="twitter:description" content="Privacy Policy for VGC Damage Calc. Read details on data processing, Google AdMob, Google AdSense, cookies, and UMP consent settings.">
+  <meta property="twitter:description" content="Privacy Policy for VGC Damage Calc (Web, iOS, Android). Details on GDPR, Firebase services, local clipboard import, self-hosted fonts, AdMob, AdSense, and consent controls.">
   <meta property="twitter:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Stylesheet & Favicon -->
@@ -108,6 +108,26 @@
       font-style: italic;
       font-size: 0.95rem;
     }
+    .consent-status-box {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .consent-status-text {
+      font-size: 0.925rem;
+      color: var(--text-main);
+    }
+    .consent-status-text span {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
     @media (max-width: 600px) {
       .privacy-container {
         margin: 2rem auto;
@@ -132,14 +152,20 @@
   <nav class="navbar">
     <div class="container navbar-container">
       <a href="../" class="logo">
-        <span class="logo-accent">Champions</span> Damage Calc
+        <span class="logo-accent">Cano Labs</span>
       </a>
-      <ul class="nav-links">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../#projects">Projects</a></li>
+        <li><a href="../calculator/">Damage Calc</a></li>
+        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener" style="color: var(--color-accent); font-weight: 600;">LatAm Hub ↗</a></li>
         <li><a href="../guides/">Guides</a></li>
-        <li><a href="../#features">Features</a></li>
-        <li><a href="../#faq">FAQ</a></li>
-        <li><a href="../#about-contact">About & Contact</a></li>
-        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Web App</a></li>
+        <li><a href="../about/">About</a></li>
+        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Web Calc</a></li>
       </ul>
     </div>
   </nav>
@@ -148,84 +174,138 @@
   <main class="privacy-container">
     <article class="privacy-content">
       <h1>Privacy Policy - VGC Damage Calc</h1>
-      <div class="last-updated">Last updated: June 23, 2026</div>
+      <div class="last-updated">Last updated: December 16, 2026</div>
 
-      <h2>1. General Information</h2>
+      <h2>1. General Information & Data Controller</h2>
       <p>
-        This application, <strong>VGC Damage Calc for Champions</strong>, developed by <strong>Cano Labs</strong> (hereinafter "the Developer"), is a utility tool designed to perform damage calculations for competitive Pokémon battles. It is available as a web application (accessible at <a href="https://calc.canolabs.dev/" target="_blank" rel="noopener">calc.canolabs.dev</a>) and mobile applications for iOS and Android.
+        This Privacy Policy explains how <strong>Cano Labs</strong> (hereinafter "the Developer", "we", or "us") handles information when you use <strong>VGC Damage Calc for Champions</strong>, including the web application (<a href="https://calc.canolabs.dev/" target="_blank" rel="noopener">calc.canolabs.dev</a>), the calculator product pages (<a href="https://canolabs.dev/calculator/">canolabs.dev/calculator/</a>), and our iOS and Android mobile applications (collectively, the "Service").
+      </p>
+      <p>
+        For GDPR and applicable data protection laws, the Data Controller is <strong>Cano Labs</strong>, reachable at <a href="mailto:cano.labs.dev@gmail.com">cano.labs.dev@gmail.com</a>.
       </p>
 
-      <h2>2. Data Collection and Usage</h2>
+      <h2>2. Local Processing, Clipboard Access & No Input Recording</h2>
       <p>
-        The Developer does not collect, store, or share any <strong>personally identifiable information</strong> (such as names, email addresses, or phone numbers) from the user. 
+        We practice data minimization. You do not need to create an account or submit personal contact details (such as your name, email address, or phone number) to use the Service.
       </p>
       <ul>
-        <li><strong>No Registration required:</strong> You do not need to create an account or sign in to use either the web or mobile versions of the application.</li>
-        <li><strong>No Location Tracking:</strong> The application does not request or access your device's precise GPS location.</li>
-        <li><strong>No Sensitive Device Permissions:</strong> The application does not access your camera, microphone, contacts, or local file system storage (except local application cache).</li>
-        <li><strong>Local Processing:</strong> All game data inputted into the application (such as specific Pokémon EV spreads, movesets, or items) is processed locally on your device.</li>
+        <li><strong>No Registration Required:</strong> No user accounts or sign-in credentials are required to use the calculator.</li>
+        <li><strong>No Sensitive Device Permissions:</strong> The Service does not request your device's GPS location, camera, microphone, contacts, or arbitrary local files (beyond standard browser/app cache for offline operation and saved preferences).</li>
+        <li><strong>On-Device Calculator Processing:</strong> Pokémon spreads, EV/Stat Point allocations, movesets, items, and damage simulations you configure are processed locally on your device.</li>
+        <li><strong>Clipboard Access (Optional Showdown Import):</strong> When you use or enable Showdown team/set import, the Service may inspect your clipboard text locally in device memory to detect a valid Pokémon set format. Non-matching clipboard contents are immediately ignored and discarded. <strong>No clipboard text is ever stored, logged, or transmitted</strong> to Cano Labs, Firebase, analytics, crash reporting, or any third party. You can deny or revoke clipboard access at any time in your browser or OS settings.</li>
+        <li><strong>No Keystroke or Input Session Replay:</strong> The Service does not run session replay tools that record your keystrokes, typed inputs, or clipboard contents.</li>
       </ul>
 
-      <h2>3. Advertising and Cookies</h2>
+      <h2>3. Infrastructure, Firebase Services & Fonts (GDPR Disclosures)</h2>
       <p>
-        To keep this service free, we display advertisements in both our web and mobile applications using third-party services. These services may collect and process user data under their own privacy policies.
+        Even though you do not create an account, delivering a website or fetching live format data requires standard network requests that transmit technical connection data (such as your IP address and device/browser headers). Under the EU/UK GDPR, IP addresses and pseudonymous device/app identifiers are treated as personal data.
       </p>
 
-      <h3>3.1. Google AdMob (Mobile Applications)</h3>
-      <p>
-        The iOS and Android mobile applications display ads provided by Google AdMob. Google AdMob uses mobile device identifiers (such as the Android Advertising ID or iOS IDFA) and may collect general technical data to serve and measure advertisements.
-      </p>
+      <h3>3.1. Web Hosting & Locally Self-Hosted Fonts</h3>
       <ul>
-        <li><strong>Consent Management (GDPR Compliance):</strong> For users residing in the European Economic Area (EEA) and the United Kingdom (UK), the application uses the Google User Messaging Platform (UMP) SDK to collect and manage cookie and advertisement consent.</li>
-        <li><strong>Personalized vs. Non-Personalized Ads:</strong> If you grant consent, AdMob will show personalized ads tailored to your interests based on your app activity and device history. If you decline consent or opt-out, AdMob will serve <strong>non-personalized ads</strong>. Non-personalized ads do not use device identifiers for ad targeting, but still require cookies/identifiers for frequency capping, aggregated ad reporting, and combatting fraud and abuse.</li>
-        <li><strong>Revoking or Modifying Consent:</strong> You can change, review, or withdraw your consent settings at any time. To do so, open the bottom navigation sheet (on mobile) or settings menu in the app and select <strong>"Privacy Settings"</strong> to re-open the consent options window.</li>
+        <li><strong>Web Hosting (Firebase Hosting & GitHub Pages):</strong> Our web pages and application assets are served via GitHub Pages (<code>canolabs.dev</code>) and Firebase Hosting (<code>calc.canolabs.dev</code>). When your browser loads the site, these hosts process your IP address, timestamp, requested URL, and User-Agent header to deliver the page and protect against abuse/DDoS attacks. <em>Legal basis:</em> Performance of a requested service and legitimate interest in secure delivery (Art. 6(1)(b) &amp; Art. 6(1)(f) GDPR).</li>
+        <li><strong>Self-Hosted Typography:</strong> Web fonts (<code>Inter</code> and <code>Outfit</code>) on <code>canolabs.dev</code> are self-hosted directly from our own domain rather than loaded from external Google Fonts CDN servers, preventing unnecessary third-party font tracking connections.</li>
       </ul>
 
-      <h3>3.2. Google AdSense (Web Application)</h3>
+      <h3>3.2. Firebase Data Fetching (Legality Rules & Usage Statistics)</h3>
       <p>
-        The web application hosted at <a href="https://calc.canolabs.dev/">calc.canolabs.dev</a> uses Google AdSense to serve advertisements.
+        To keep competitive format legality rulesets, Pokémon usage statistics, and meta reference data up to date, the application fetches public configuration and dataset files from <strong>Google Firebase</strong> (Cloud Firestore, Firebase Realtime Database, and/or Cloud Storage for Firebase).
       </p>
       <ul>
-        <li>Google, as a third-party vendor, uses cookies to serve ads on our site.</li>
-        <li>Google's use of advertising cookies enables it and its partners to serve ads to our users based on their visit to our sites and/or other sites on the Internet.</li>
-        <li><strong>Opting Out:</strong> You may opt-out of personalized web advertising by visiting the <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ad Settings</a> page. Alternatively, you can opt-out of a third-party vendor's use of cookies for personalized advertising by visiting <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info</a>.</li>
+        <li><strong>Data Processed:</strong> Only the standard HTTPS network metadata necessary to fulfill the request (IP address, request timestamp, and basic platform/client headers). No personal team spreads or clipboard contents are uploaded when reading these datasets.</li>
+        <li><strong>Legal Basis:</strong> Performance of a service you requested and legitimate interest in providing accurate, current format data (Art. 6(1)(b) &amp; Art. 6(1)(f) GDPR).</li>
       </ul>
 
-      <h2>4. Analytics and Third-Party Services</h2>
+      <h3>3.3. Google Analytics for Firebase</h3>
       <p>
-        To improve the application experience and understand user preferences, the app uses analytical services to collect aggregated, non-personally identifiable statistical data.
-      </p>
-
-      <h3>4.1. Google Analytics for Firebase</h3>
-      <p>
-        We use Google Analytics for Firebase to collect anonymous usage statistics. This helps us understand feature usage, crash occurrences, and general navigation flows. The data collected includes:
+        We use <strong>Google Analytics for Firebase</strong> to understand overall feature usage, navigation flows, and general app performance.
       </p>
       <ul>
-        <li><strong>App Interactions:</strong> Anonymous information about features clicked and calculations initiated.</li>
-        <li><strong>Device Information:</strong> Technical details such as device model, OS version, and language settings.</li>
-        <li><strong>Approximate Location:</strong> Country and city-level geographical location estimated from your IP address.</li>
+        <li><strong>Data Collected:</strong> Pseudonymous Firebase App Instance IDs, app interaction events (such as features used or calculations initiated), device model, OS version, language settings, and approximate country/city-level location derived from your IP address.</li>
+        <li><strong>Legal Basis:</strong> Where required by law (including the EEA, UK, and Switzerland), analytics identifiers are processed based on your <strong>opt-in consent</strong> (Art. 6(1)(a) GDPR), which you may withdraw at any time. Elsewhere, processing relies on our legitimate interest in improving the Service (Art. 6(1)(f) GDPR).</li>
+      </ul>
+
+      <h3>3.4. Firebase Crashlytics</h3>
+      <p>
+        We use <strong>Firebase Crashlytics</strong> to detect crashes, runtime exceptions, and stability regressions in our applications.
+      </p>
+      <ul>
+        <li><strong>Data Collected:</strong> Crash stack traces, Crashlytics Installation UUIDs, device hardware/OS version, app version, and general system state at the time of a crash. We do not log your clipboard contents or personal input strings into Crashlytics.</li>
+        <li><strong>Legal Basis:</strong> Legitimate interest in maintaining application security, stability, and reliability (Art. 6(1)(f) GDPR), or consent where required by applicable law.</li>
       </ul>
       <p>
-        This analytics data is aggregated and cannot be used to identify you personally.
+        Google LLC / Google Ireland Limited acts as our data processor for Firebase services under the Google Cloud / Firebase Data Processing Addendum. For details, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy &amp; Terms</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.
       </p>
 
-      <h3>4.2. App Store Services (Google Play & Apple App Store)</h3>
+      <h2>4. Advertising, Cookies & Consent Management</h2>
       <p>
-        The mobile applications are distributed via the Google Play Store and Apple App Store. Google and Apple may collect anonymous technical statistics (such as crash reports and installation rates) governed by their own policies:
+        To keep VGC Damage Calc free, we display advertisements through Google advertising services. These partners may process device identifiers, cookies, and IP addresses under their own privacy policies and applicable consent choices.
+      </p>
+
+      <h3>4.1. Google AdMob (Mobile Applications)</h3>
+      <p>
+        The iOS and Android applications display ads provided by Google AdMob, which may use mobile advertising identifiers (Android Advertising ID or Apple IDFA) and technical device signals to serve, cap, and measure ads.
       </p>
       <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy & Terms</a></li>
+        <li><strong>Consent Management (UMP SDK):</strong> For users in the EEA, UK, and Switzerland, the app uses Google's User Messaging Platform (UMP) SDK to obtain and manage consent prior to loading personalized ads or advertising identifiers.</li>
+        <li><strong>Personalized vs. Non-Personalized Ads:</strong> With your consent, AdMob serves personalized ads. If you decline or withdraw consent, AdMob serves <strong>non-personalized ads</strong>, which do not use advertising IDs for behavioral profiling, though limited technical signals/identifiers may still be used for frequency capping, aggregated reporting, and fraud prevention.</li>
+        <li><strong>Managing or Revoking Mobile Consent:</strong> Open the app's bottom navigation sheet or settings menu and select <strong>"Privacy Settings"</strong> at any time to review or withdraw your consent. You can also reset or limit ad tracking in your iOS/Android system settings.</li>
+      </ul>
+
+      <h3>4.2. Google AdSense & Web Cookie Preferences</h3>
+      <p>
+        Our web pages (<a href="https://canolabs.dev/">canolabs.dev</a> and <a href="https://calc.canolabs.dev/" target="_blank" rel="noopener">calc.canolabs.dev</a>) use Google AdSense to display advertisements.
+      </p>
+      <ul>
+        <li><strong>Consent-Gated Loading:</strong> On <code>canolabs.dev</code>, Google AdSense scripts and advertising cookies are <strong>blocked until you click "Accept"</strong> in our cookie banner. If you click <strong>"Decline"</strong>, AdSense advertising scripts are not loaded on that page.</li>
+        <li><strong>Google Cookies &amp; Opt-Out:</strong> When enabled, Google and its partners use cookies to serve and measure ads. You can also manage Google ad personalization at <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ad Settings</a> or opt out of participating third-party vendors at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info</a>.</li>
+      </ul>
+
+      <div class="consent-status-box">
+        <div class="consent-status-text">
+          <strong>Current Web Cookie Preference:</strong> <span data-cookie-status>Checking preference...</span>
+        </div>
+        <button type="button" class="btn btn-secondary cookie-btn" data-cookie-settings>Manage Cookie Settings</button>
+      </div>
+
+      <h3>4.3. App Store Services (Apple & Google Play)</h3>
+      <p>
+        Our mobile apps are distributed through the Apple App Store and Google Play Store. Apple and Google independently process installation, billing, and platform diagnostic metrics under their respective policies:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy &amp; Terms</a></li>
         <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
       </ul>
 
-      <h2>5. Children’s Privacy</h2>
+      <h2>5. International Transfers & Data Retention</h2>
+      <ul>
+        <li><strong>International Data Transfers:</strong> Because our service providers (Google/Firebase and GitHub) operate global infrastructure including servers in the United States, technical data may be transferred outside the EEA/UK. Where applicable, these transfers rely on the EU-US Data Privacy Framework (DPF), UK Extension, Swiss-US DPF, or European Commission Standard Contractual Clauses (SCCs).</li>
+        <li><strong>Data Retention:</strong> Local calculator data remains solely on your device until you clear your browser storage or uninstall the app. Server access logs are retained briefly for security/operations. Firebase Crashlytics crash logs are generally retained for up to 90 days, and Google Analytics for Firebase event data is retained according to our configured Firebase retention window (2 to 14 months) before automatic deletion or aggregation.</li>
+      </ul>
+
+      <h2>6. Your Privacy Rights (GDPR & US State Laws)</h2>
       <p>
-        This application is safe for users of all ages. We do not knowingly collect personally identifiable information from children under 13. Usage data collected via Firebase is anonymous and used solely for application improvement.
+        Depending on your jurisdiction (including the EEA, UK, Switzerland, or US states such as California under the CCPA/CPRA), you may have the right to:
+      </p>
+      <ul>
+        <li><strong>Access, Rectification &amp; Erasure:</strong> Request access to, correction of, or deletion of personal data we control (note that because we do not collect accounts or names, we generally cannot associate pseudonymous Firebase IDs with an individual unless you provide the relevant instance identifier).</li>
+        <li><strong>Restriction, Portability &amp; Objection:</strong> Object to processing based on legitimate interests or request restriction/portability where technically applicable.</li>
+        <li><strong>Withdraw Consent:</strong> Withdraw consent for advertising or analytics at any time using the in-app <strong>Privacy Settings</strong> or web <strong>Cookie Settings</strong> button without affecting prior lawful processing.</li>
+        <li><strong>Opt-Out of Ad "Sharing" (CCPA/CPRA):</strong> We do not sell personal data for money. To opt out of cross-context behavioral advertising ("sharing" under California law), decline advertising cookies in our banner or disable personalized ads in the app's Privacy Settings.</li>
+        <li><strong>Lodge a Complaint:</strong> EEA/UK residents have the right to file a complaint with their local data protection supervisory authority.</li>
+      </ul>
+
+      <h2>7. Children’s Privacy</h2>
+      <p>
+        The Service is not directed to children under the age of 13 (or under 16, or the applicable age of digital consent in your EEA member state) without verifiable parental consent. We do not knowingly collect personal data from children for personalized advertising, analytics tracking, or profiling. If you believe a child has provided personal data to us, please contact us so we can take appropriate action.
       </p>
 
-      <h2>6. Contact</h2>
+      <h2>8. Changes to This Policy & Contact</h2>
       <p>
-        If you have any questions, suggestions, or concerns regarding this Privacy Policy, please feel free to contact the Developer at:
+        We may update this Privacy Policy from time to time to reflect changes in our software, third-party SDKs, or legal requirements. Updates take effect when posted with a revised "Last updated" date at the top of this page.
+      </p>
+      <p>
+        If you have questions, privacy requests, or concerns regarding this Privacy Policy, please contact the Developer at:
       </p>
       <p style="font-weight: 500; font-family: var(--font-display);">
         Email: <a href="mailto:cano.labs.dev@gmail.com">cano.labs.dev@gmail.com</a>
@@ -237,22 +317,43 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-logo">
-        <span>Champions</span> Damage Calc
+        <a href="../" style="color: inherit; text-decoration: none;"><span style="color: var(--color-primary);">Cano Labs</span></a> · Competitive Pokémon Software
       </div>
       <ul class="footer-links">
+        <li><a href="../#projects">Projects</a></li>
+        <li><a href="../calculator/">Damage Calc</a></li>
+        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub</a></li>
         <li><a href="../guides/">Guides</a></li>
-        <li><a href="../#features">Features</a></li>
-        <li><a href="../#faq">FAQ</a></li>
         <li><a href="../about/">About Us</a></li>
         <li><a href="../contact/">Contact</a></li>
         <li><a href="../terms/">Terms of Service</a></li>
         <li><a href="../privacy/">Privacy Policy</a></li>
+        <li><button type="button" class="footer-cookie-btn" data-cookie-settings>Cookie Settings</button></li>
       </ul>
       <p class="footer-disclaimer">
-        Disclaimer: This calculator is an unofficial tool and is not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
+        Disclaimer: Cano Labs tools are unofficial and not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
       </p>
     </div>
   </footer>
 
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    if (navToggle && navLinks) {
+      navToggle.addEventListener('click', () => {
+        const isActive = navLinks.classList.toggle('active');
+        navToggle.classList.toggle('active');
+        navToggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+      });
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          navToggle.classList.remove('active');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  </script>
+  <script src="../assets/js/consent.js" data-root="../" defer></script>
 </body>
 </html>

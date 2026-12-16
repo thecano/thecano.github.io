@@ -7,7 +7,7 @@
   
   <!-- Primary SEO Metadata -->
   <title>Terms of Service - VGC Damage Calc</title>
-  <meta name="description" content="Read the Terms of Service for VGC Damage Calc. Intellectual property rights, disclaimer of liability, and third-party links information.">
+  <meta name="description" content="Terms of Service for VGC Damage Calc (Web, iOS, Android). Covers permitted use, intellectual property, unofficial legality/usage data disclaimers, liability limits, and App Store terms.">
   <meta name="author" content="thecano">
   <link rel="canonical" href="https://canolabs.dev/terms/">
 
@@ -15,14 +15,14 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://canolabs.dev/terms/">
   <meta property="og:title" content="Terms of Service - VGC Damage Calc">
-  <meta property="og:description" content="Read the Terms of Service for VGC Damage Calc. Intellectual property rights, disclaimer of liability, and third-party links information.">
+  <meta property="og:description" content="Terms of Service for VGC Damage Calc (Web, iOS, Android). Covers permitted use, intellectual property, unofficial legality/usage data disclaimers, liability limits, and App Store terms.">
   <meta property="og:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary">
   <meta property="twitter:url" content="https://canolabs.dev/terms/">
   <meta property="twitter:title" content="Terms of Service - VGC Damage Calc">
-  <meta property="twitter:description" content="Read the Terms of Service for VGC Damage Calc. Intellectual property rights, disclaimer of liability, and third-party links information.">
+  <meta property="twitter:description" content="Terms of Service for VGC Damage Calc (Web, iOS, Android). Covers permitted use, intellectual property, unofficial legality/usage data disclaimers, liability limits, and App Store terms.">
   <meta property="twitter:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Stylesheet & Favicon -->
@@ -78,6 +78,15 @@
       line-height: 1.6;
       font-size: 0.975rem;
     }
+    .terms-content a {
+      color: var(--color-primary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: var(--transition-fast);
+    }
+    .terms-content a:hover {
+      text-decoration: underline;
+    }
     @media (max-width: 600px) {
       .terms-container {
         margin: 2rem auto;
@@ -98,14 +107,20 @@
   <nav class="navbar">
     <div class="container navbar-container">
       <a href="../" class="logo">
-        <span class="logo-accent">Champions</span> Damage Calc
+        <span class="logo-accent">Cano Labs</span>
       </a>
-      <ul class="nav-links">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../#projects">Projects</a></li>
+        <li><a href="../calculator/">Damage Calc</a></li>
+        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener" style="color: var(--color-accent); font-weight: 600;">LatAm Hub ↗</a></li>
         <li><a href="../guides/">Guides</a></li>
-        <li><a href="../#features">Features</a></li>
-        <li><a href="../#faq">FAQ</a></li>
-        <li><a href="../#about-contact">About & Contact</a></li>
-        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Web App</a></li>
+        <li><a href="../about/">About</a></li>
+        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Web Calc</a></li>
       </ul>
     </div>
   </nav>
@@ -113,53 +128,77 @@
   <!-- CONTENT -->
   <main class="terms-container">
     <article class="terms-content">
-      <h1>Terms of Service</h1>
-      <div class="last-updated">Last updated: June 23, 2026</div>
+      <h1>Terms of Service - VGC Damage Calc</h1>
+      <div class="last-updated">Last updated: December 16, 2026</div>
 
-      <h2>1. Acceptance of Terms</h2>
+      <h2>1. Acceptance of Terms &amp; Eligibility</h2>
       <p>
-        By accessing and using the <strong>VGC Damage Calculator for Pokémon Champions</strong> website (located at canolabs.dev and its subdomains) or using our mobile application, you agree to comply with and be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
+        By accessing or using <strong>VGC Damage Calc for Pokémon Champions</strong>—including the web application (<a href="https://calc.canolabs.dev/" target="_blank" rel="noopener">calc.canolabs.dev</a>), its product pages (<a href="https://canolabs.dev/calculator/">canolabs.dev/calculator/</a>), and our iOS and Android mobile applications (collectively, the "Service")—you agree to be bound by these Terms of Service and our <a href="../privacy/">Privacy Policy</a>. If you do not agree, please discontinue use of the Service.
+      </p>
+      <p>
+        You must be at least 13 years old (or the applicable age of digital consent in your jurisdiction) to use the Service independently, or use it under the supervision of a parent or legal guardian who agrees to these Terms.
       </p>
 
-      <h2>2. Use of the Calculator</h2>
+      <h2>2. Permitted Use &amp; Restrictions</h2>
       <p>
-        The VGC Damage Calculator is provided as a free, educational utility for simulation and analytical purposes. You agree to use this application only for lawful purposes. You may not:
+        VGC Damage Calc is provided as a free utility for analytical, educational, and competitive simulation purposes. You agree to use the Service only for lawful purposes and may not:
       </p>
       <ul>
-        <li>Use the calculator in any manner that could disable, overburden, damage, or impair the site or interfere with any other party's use.</li>
-        <li>Attempt to gain unauthorized access to our web hosting servers, systems, or databases.</li>
-        <li>Utilize automated crawlers, scrapers, or bots to harvest data from our calculation engines without written authorization.</li>
+        <li>Use the Service in any way that could disable, overburden, disrupt, or impair our websites, calculation engines, or backend infrastructure.</li>
+        <li>Attempt unauthorized access to our hosting infrastructure, Firebase databases, Cloud Storage buckets, or APIs.</li>
+        <li>Use automated crawlers, scrapers, bots, or scripts to bulk-extract datasets, legality lists, usage statistics, or calculation outputs without prior written permission.</li>
+        <li>Circumvent or tamper with advertising, consent management, or security mechanisms within the Service.</li>
       </ul>
 
-      <h2>3. Intellectual Property Rights</h2>
+      <h2>3. Intellectual Property &amp; Unofficial Fan Tool Notice</h2>
       <p>
-        The custom calculation engine, source code, website layouts, custom graphics, and CSS stylesheets are the property of Cano Labs and are protected by copyright, trademark, and other intellectual property laws. 
+        The custom calculation engine, source code, user interface layouts, custom graphics, and stylesheets created by Cano Labs are the intellectual property of Cano Labs and are protected by copyright and applicable intellectual property laws.
       </p>
       <p>
-        Pokémon, Pokémon character names, moves, abilities, items, stats, and graphics are trademarks of Nintendo, Game Freak, and The Pokémon Company. Cano Labs claims no ownership or affiliation with Nintendo, Game Freak, or The Pokémon Company. This tool is an unofficial community resource created under fair-use guidelines for analytical and educational purposes.
-      </p>
-
-      <h2>4. Third-Party Advertisements & Links</h2>
-      <p>
-        Our services display advertisements provided by Google AdSense and Google AdMob. These ads are served by third-party networks and we do not control the specific content of individual ads or the sites they link to. Our site may also link to external sites (such as the App Store, Google Play, or Pokemon Showdown). We are not responsible for the privacy practices, content, or terms of third-party websites.
+        Pokémon, Pokémon character names, moves, abilities, items, stats, and game imagery are trademarks of Nintendo, Game Freak, and The Pokémon Company. Cano Labs is an independent community developer and is not affiliated with, endorsed by, sponsored by, or officially approved by Nintendo, Game Freak, or The Pokémon Company.
       </p>
 
-      <h2>5. Disclaimer of Warranties</h2>
+      <h2>4. Unofficial Data, Legality Rulesets &amp; Competitive Disclaimer</h2>
       <p>
-        This calculator is provided on an "as is" and "as available" basis without warranties of any kind, either express or implied. While we strive to maintain absolute mathematical accuracy for Pokémon Champions mechanics, Cano Labs does not guarantee that the tool will be 100% error-free, uninterrupted, or that bugs will be immediately resolved. Damage calculations in Pokémon involve random damage rolls, and actual in-game results may vary slightly due to rounding anomalies or undocumented mechanical interactions.
+        While we strive for accuracy, all damage formulas, Stat Point (SP) calculations, format legality rulesets, and competitive usage statistics (including datasets fetched dynamically from Firebase or bundled for offline use) are provided strictly as unofficial community reference estimates.
+      </p>
+      <ul>
+        <li><strong>No Tournament Guarantee:</strong> Game updates, server-side patches, undocumented mechanical interactions, or delayed dataset updates may cause discrepancies between the Service and live game behavior or official tournament rules.</li>
+        <li><strong>Player Responsibility:</strong> You are solely responsible for verifying official Play! Pokémon / The Pokémon Company International (TPCI) format legality, team sheet accuracy, and tournament regulations before entering any event. Cano Labs accepts no liability for match losses, team sheet penalties, or tournament disqualifications.</li>
+      </ul>
+
+      <h2>5. Third-Party Services, Ads &amp; App Store Terms</h2>
+      <p>
+        The Service relies on third-party infrastructure and services—including Google Firebase (for data delivery, analytics, and crash diagnostics), Google AdSense (web advertising), and Google AdMob (mobile advertising)—and may link to external websites such as the Apple App Store, Google Play Store, or Pokémon Showdown. We do not control and are not responsible for third-party websites, ad content, or external practices.
+      </p>
+      <p>
+        <strong>Mobile App Store Notice:</strong> If you download the mobile application via the Apple App Store or Google Play Store, you acknowledge that these Terms are concluded between you and Cano Labs only (not Apple Inc. or Google LLC). Neither Apple nor Google is responsible for the Service, its content, maintenance, support, or any claims relating to it.
       </p>
 
-      <h2>6. Limitation of Liability</h2>
+      <h2>6. Service Availability &amp; Modifications</h2>
       <p>
-        In no event shall Cano Labs, its developers, or contributors be liable for any direct, indirect, incidental, special, or consequential damages arising out of the use of or inability to use this calculation tool, even if advised of the possibility of such damages.
+        We reserve the right to modify, update, suspend, or discontinue any part of the Service—including offline datasets, online Firebase legality/usage feeds, or supported platforms—at any time without prior notice or liability.
       </p>
 
-      <h2>7. Changes to Terms</h2>
+      <h2>7. Disclaimer of Warranties</h2>
       <p>
-        We reserve the right to modify these Terms of Service at any time. We will indicate changes by updating the "Last updated" date at the top of this page. Your continued use of our services after such modifications constitutes acceptance of the updated terms.
+        THE SERVICE IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, OR NON-INFRINGEMENT. WE DO NOT WARRANT THAT CALCULATIONS, LEGALITY LISTS, OR SERVICE ACCESS WILL BE UNINTERRUPTED OR ERROR-FREE.
       </p>
 
-      <h2>8. Contact Information</h2>
+      <h2>8. Limitation of Liability &amp; Indemnification</h2>
+      <p>
+        TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL CANO LABS, ITS DEVELOPERS, OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES (INCLUDING LOSS OF DATA, MATCH RESULTS, OR TOURNAMENT STANDINGS) ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE SERVICE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+      </p>
+      <p>
+        You agree to indemnify and hold harmless Cano Labs from any claims, liabilities, damages, or expenses arising from your misuse of the Service or violation of these Terms.
+      </p>
+
+      <h2>9. Severability &amp; Changes to Terms</h2>
+      <p>
+        If any provision of these Terms is held unenforceable, the remaining provisions shall remain in full force and effect. We may revise these Terms at any time by updating the "Last updated" date above; continued use of the Service after updates take effect constitutes acceptance of the revised Terms.
+      </p>
+
+      <h2>10. Contact Information</h2>
       <p>
         For questions regarding these Terms of Service, please contact us at: <a href="mailto:cano.labs.dev@gmail.com">cano.labs.dev@gmail.com</a>.
       </p>
@@ -170,22 +209,43 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-logo">
-        <span>Champions</span> Damage Calc
+        <a href="../" style="color: inherit; text-decoration: none;"><span style="color: var(--color-primary);">Cano Labs</span></a> · Competitive Pokémon Software
       </div>
       <ul class="footer-links">
+        <li><a href="../#projects">Projects</a></li>
+        <li><a href="../calculator/">Damage Calc</a></li>
+        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub</a></li>
         <li><a href="../guides/">Guides</a></li>
-        <li><a href="../#features">Features</a></li>
-        <li><a href="../#faq">FAQ</a></li>
         <li><a href="../about/">About Us</a></li>
         <li><a href="../contact/">Contact</a></li>
         <li><a href="../terms/">Terms of Service</a></li>
         <li><a href="../privacy/">Privacy Policy</a></li>
+        <li><button type="button" class="footer-cookie-btn" data-cookie-settings>Cookie Settings</button></li>
       </ul>
       <p class="footer-disclaimer">
-        Disclaimer: This calculator is an unofficial tool and is not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
+        Disclaimer: Cano Labs tools are unofficial and not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
       </p>
     </div>
   </footer>
 
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    if (navToggle && navLinks) {
+      navToggle.addEventListener('click', () => {
+        const isActive = navLinks.classList.toggle('active');
+        navToggle.classList.toggle('active');
+        navToggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+      });
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          navToggle.classList.remove('active');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  </script>
+  <script src="../assets/js/consent.js" data-root="../" defer></script>
 </body>
 </html>
