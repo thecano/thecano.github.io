@@ -176,7 +176,11 @@
       <h1>Privacy Policy - VGC Damage Calc</h1>
       <div class="last-updated">Last updated: December 30, 2026</div>
 
-      <h2>1. General Information & Data Controller</h2>
+      <p>
+        <strong>Privacy choices.</strong> Jump to <a href="#analytics">calculator analytics</a>, <a href="#mobile-ads">mobile advertising</a>, <a href="#website-cookies">website cookies</a> or <a href="#contact">privacy requests</a>.
+      </p>
+
+      <h2>1. General Information &amp; Data Controller</h2>
       <p>
         This Privacy Policy explains how <strong>Cano Labs</strong> (hereinafter "the Developer", "we", or "us") handles information when you use <strong>VGC Damage Calc for Champions</strong>, including the web application (<a href="https://calc.canolabs.dev/" target="_blank" rel="noopener">calc.canolabs.dev</a>), the calculator product pages (<a href="https://canolabs.dev/calculator/">canolabs.dev/calculator/</a>), and our iOS and Android mobile applications (collectively, the "Service").
       </p>
@@ -190,9 +194,9 @@
       </p>
       <ul>
         <li><strong>No Registration Required:</strong> No user accounts or sign-in credentials are required to use the calculator.</li>
-        <li><strong>No Sensitive Device Permissions:</strong> The Service does not request your device's GPS location, camera, microphone, contacts, or arbitrary local files (beyond standard browser/app cache for offline operation and saved preferences).</li>
+        <li><strong>Device access.</strong> The calculator does not request GPS, camera, microphone or contacts access. If you select a screenshot for import, the calculator reads the image on your device. It does not upload the image for recognition.</li>
         <li><strong>On-Device Calculator Processing:</strong> Pokémon spreads, EV/Stat Point allocations, movesets, items, and damage simulations you configure are processed locally on your device.</li>
-        <li><strong>Clipboard Access (User-Initiated Showdown Import):</strong> Only when you explicitly tap a Showdown import action, the Service reads your clipboard text locally in device memory to parse a valid Pokémon set or team format. The Service does not automatically inspect your clipboard in the background or on app resume. Non-matching clipboard contents are immediately ignored and discarded, and <strong>no clipboard text is ever stored, logged, or transmitted</strong> to Cano Labs, Firebase, analytics, or any third party. You can deny or revoke clipboard access at any time in your browser or OS settings.</li>
+        <li><strong>Clipboard and team imports.</strong> When you tap the paste button, the calculator reads the text into the import form. It does not check your clipboard in the background or when you reopen the app. It parses Showdown text locally. If you import a supported paste link, it requests the team from the linked site (see section 3.4). You can save imported teams locally. We do not send clipboard contents to Analytics.</li>
         <li><strong>Optional Local Team Sheet Registration Data:</strong> If you use the tournament Team Sheet PDF export, saving personal registration details (such as player name, date of birth, or Play! Pokémon ID) is disabled by default (opt-in). When enabled, those details remain strictly on your device, are excluded from Android cloud backups, and are never transmitted to Cano Labs or any third party.</li>
         <li><strong>No Keystroke or Input Session Replay:</strong> The Service does not run session replay tools that record your keystrokes, typed inputs, or clipboard contents.</li>
       </ul>
@@ -218,21 +222,33 @@
         <li><strong>Legal Basis:</strong> Performance of a service you requested and legitimate interest in providing accurate, current format data (Art. 6(1)(b) &amp; Art. 6(1)(f) GDPR).</li>
       </ul>
 
-      <h3>3.3. Google Analytics for Firebase</h3>
+      <h3 id="analytics">3.3. Usage analytics in the calculator</h3>
       <p>
-        We use <strong>Google Analytics for Firebase</strong> (with Google Signals disabled) to understand overall feature usage, navigation flows, and general app performance. We do <strong>not</strong> use Firebase Crashlytics or third-party crash/session-replay SDKs.
+        We use <strong>Google Analytics for Firebase</strong> to understand which tools people use, where imports fail and how we can improve the calculator. You can use the calculator with Analytics turned off. We do not use Firebase Crashlytics.
+      </p>
+      <p>
+        <strong>To turn Analytics off,</strong> open <strong>Settings → Support &amp; About → Usage analytics</strong> in the calculator. Your choice is saved for that app installation or browser. Repeat it on each device or browser you use. Clearing app or browser data can remove your preference.
       </p>
       <ul>
-        <li><strong>Data Collected:</strong> Pseudonymous Firebase App Instance IDs, minimized allowlisted app interaction events (such as features used or calculations initiated), device model, OS version, language settings, and approximate country/city-level location derived from your IP address.</li>
-        <li><strong>Legal Basis:</strong> Analytics collection starts disabled by default and is enabled only with your explicit <strong>opt-in consent</strong> (Art. 6(1)(a) GDPR) where available, which you may withdraw at any time in Privacy Settings.</li>
+        <li><strong>iOS and Android.</strong> In versions with Usage analytics, the app checks age protections and Google's User Messaging Platform (UMP) before enabling collection. In the EEA, UK and Switzerland, the existing Google consent message covers analytics storage. The app uses your choice without a second Analytics pop-up.</li>
+        <li><strong>When Analytics starts on.</strong> If you grant analytics storage, or Google reports that Consent Mode does not apply to you, the app enables Analytics by default unless you have turned it off or age protections apply. When Consent Mode does not apply, collection can start without a prompt. This status does not mean you gave consent.</li>
+        <li><strong>When Analytics stays off.</strong> A denial, a pending or failed consent check, or a missing, invalid or unconfigured analytics signal keeps collection off. The switch cannot override a denial or the <a href="#age-protections">age protections in section 7</a>. A saved opt-out continues to apply after Google updates your consent choices.</li>
+        <li><strong>Ad-Free.</strong> Removing ads does not change your Analytics preference. The app can check consent in the background without displaying an advertising form.</li>
+        <li><strong>Web calculator.</strong> At <a href="https://calc.canolabs.dev/">calc.canolabs.dev</a>, Analytics stays off until you opt in. If enabled, Analytics may use browser cookies to recognize repeat visits. The cookie controls on this website only manage advertising on <code>canolabs.dev</code>.</li>
       </ul>
       <p>
-        Google LLC / Google Ireland Limited acts as our data processor for Firebase services under the Google Cloud / Firebase Data Processing Addendum. For details, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy &amp; Terms</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.
+        <strong>What Google receives when Analytics is on.</strong> Events may include a pseudonymous app or browser identifier, device model, operating system, language, approximate location derived from your IP address, screens visited, features used, import outcomes, ad interactions and purchase events. We do not include team text, screenshot images, registration details or bug report descriptions in Analytics events.
+      </p>
+      <p>
+        We may export these events to <strong>Google BigQuery</strong> to compare feature usage over time and investigate problems. See <a href="#retention">section 5</a> for how long copies may remain. Turning off Analytics stops future collection through the calculator. It does not automatically erase events already sent.
+      </p>
+      <p>
+        For Analytics subject to the GDPR, we rely on your consent under Article 6(1)(a). You can withdraw consent at any time. For more about Google's services, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.
       </p>
 
-      <h3>3.4. User-Initiated Third-Party Data Sources</h3>
+      <h3>3.4. Third-Party Data Sources</h3>
       <p>
-        Certain optional features connect directly from your device to independent third-party APIs or websites <strong>only when you actively invoke those features</strong> (they do not run automatically on app startup). Because these requests go directly to third-party servers, those providers receive standard HTTPS connection metadata (including your IP address and HTTP headers) under their own privacy policies:
+        When the calculator retrieves external data, the provider receives the requested URL, your IP address and standard HTTP headers. Each provider handles these requests under its own privacy policy.
       </p>
       <ul>
         <li><strong>Limitless TCG (<code>play.limitlesstcg.com</code>):</strong> Contacted when you open the Limitless tournament browser or standings view to fetch live public VGC tournament listings and standings. Public player names and team lists returned by Limitless are displayed ephemerally on your device and are not stored on Cano Labs servers.</li>
@@ -253,17 +269,17 @@
         To keep VGC Damage Calc free, we display advertisements through Google advertising services. These partners may process device identifiers, cookies, and IP addresses under their own privacy policies and applicable consent choices.
       </p>
 
-      <h3>4.1. Google AdMob (Mobile Applications)</h3>
+      <h3 id="mobile-ads">4.1. Google AdMob (Mobile Applications)</h3>
       <p>
         The iOS and Android applications display ads provided by Google AdMob, which may use mobile advertising identifiers (Android Advertising ID or Apple IDFA) and technical device signals to serve, cap, and measure ads.
       </p>
       <ul>
         <li><strong>Consent Management (UMP SDK):</strong> For users in the EEA, UK, and Switzerland, the app uses Google's User Messaging Platform (UMP) SDK to obtain and manage consent prior to loading personalized ads or advertising identifiers.</li>
-        <li><strong>Personalized vs. Non-Personalized Ads:</strong> With your consent, AdMob serves personalized ads. If you decline or withdraw consent, AdMob serves <strong>non-personalized ads</strong>, which do not use advertising IDs for behavioral profiling, though limited technical signals/identifiers may still be used for frequency capping, aggregated reporting, and fraud prevention.</li>
-        <li><strong>Managing or Revoking Mobile Consent:</strong> Open the app's bottom navigation sheet or settings menu and select <strong>"Privacy Settings"</strong> at any time to review or withdraw your consent. You can also reset or limit ad tracking in your iOS/Android system settings.</li>
+        <li><strong>Ad choices.</strong> Depending on your choices and the applicable restrictions, AdMob may show personalized, non-personalized or limited ads, or no ads. Non-personalized ads may still use identifiers for frequency limits, reporting and fraud prevention. Enabling Usage analytics does not authorize personalized ads.</li>
+        <li><strong>Changing your choices.</strong> Where Google offers privacy options in the ad-supported app, open <strong>Settings → Support &amp; About → Privacy Settings</strong> to review or withdraw your choices. You can also limit ad tracking in your device settings. The separate <a href="#analytics">Usage analytics</a> switch controls calculator measurement.</li>
       </ul>
 
-      <h3>4.2. Google AdSense &amp; Web Cookie Preferences</h3>
+      <h3 id="website-cookies">4.2. Google AdSense &amp; Web Cookie Preferences</h3>
       <p>
         Our informational web pages on <a href="https://canolabs.dev/">canolabs.dev</a> use Google AdSense to display advertisements. The web calculator application (<a href="https://calc.canolabs.dev/" target="_blank" rel="noopener">calc.canolabs.dev</a>) does <strong>not</strong> load Google AdSense scripts or advertising cookies.
       </p>
@@ -272,6 +288,9 @@
         <li><strong>Google Cookies &amp; Opt-Out:</strong> When enabled, Google and its partners use cookies to serve and measure ads. You can also manage Google ad personalization at <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ad Settings</a> or opt out of participating third-party vendors at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info</a>.</li>
       </ul>
 
+      <p>
+        We save your advertising choice in this browser’s local storage. Clearing site data can remove it. To change calculator analytics, use the <a href="#analytics">calculator settings</a>.
+      </p>
       <div class="consent-status-box">
         <div class="consent-status-text">
           <strong>Current Web Cookie Preference:</strong> <span data-cookie-status>Checking preference...</span>
@@ -288,10 +307,12 @@
         <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
       </ul>
 
-      <h2>5. International Transfers & Data Retention</h2>
+      <h2 id="retention">5. International Transfers &amp; Data Retention</h2>
       <ul>
-        <li><strong>International Data Transfers:</strong> Because our service providers (Google/Firebase and GitHub) operate global infrastructure including servers in the United States, technical data may be transferred outside the EEA/UK. Where applicable, these transfers rely on the EU-US Data Privacy Framework (DPF), UK Extension, Swiss-US DPF, or European Commission Standard Contractual Clauses (SCCs).</li>
-        <li><strong>Data Retention:</strong> Local calculator data remains solely on your device until you clear your browser storage or uninstall the app. Server access logs are retained briefly for security/operations. Google Analytics for Firebase event data (when consented) is retained according to our configured Firebase retention window (2 to 14 months) before automatic deletion or aggregation.</li>
+        <li><strong>International Data Transfers:</strong> Google and GitHub operate servers worldwide. Technical data and Analytics events may be processed outside the EEA and UK, including in the United States. Where applicable, these transfers rely on the EU-US Data Privacy Framework (DPF), UK Extension, Swiss-US DPF, or European Commission Standard Contractual Clauses (SCCs).</li>
+        <li><strong>Local data.</strong> Saved teams and preferences remain on your device until you delete them or clear the relevant app or browser data. Server access logs are retained briefly for security and operations.</li>
+        <li><strong>Google Analytics.</strong> Google applies the Analytics property's retention settings to user and event data. Aggregate reports can remain available longer. See <a href="https://support.google.com/analytics/answer/7667196">Google’s explanation of Analytics retention</a>.</li>
+        <li><strong>BigQuery exports.</strong> We store exported event data in the United States. Google Analytics retention settings do not delete these copies. Tables without an expiration date can remain until we delete them. To request deletion, contact us using the address in section 8.</li>
       </ul>
 
       <h2>6. Your Privacy Rights (GDPR & US State Laws)</h2>
@@ -301,17 +322,30 @@
       <ul>
         <li><strong>Access, Rectification &amp; Erasure:</strong> Request access to, correction of, or deletion of personal data we control (note that because we do not collect accounts or names, we generally cannot associate pseudonymous Firebase IDs with an individual unless you provide the relevant instance identifier).</li>
         <li><strong>Restriction, Portability &amp; Objection:</strong> Object to processing based on legitimate interests or request restriction/portability where technically applicable.</li>
-        <li><strong>Withdraw Consent:</strong> Withdraw consent for advertising or analytics at any time using the in-app <strong>Privacy Settings</strong> or web <strong>Cookie Settings</strong> button without affecting prior lawful processing.</li>
-        <li><strong>Opt-Out of Ad "Sharing" (CCPA/CPRA):</strong> We do not sell personal data for money. To opt out of cross-context behavioral advertising ("sharing" under California law), decline advertising cookies in our banner or disable personalized ads in the app's Privacy Settings.</li>
+        <li><strong>Withdraw consent or opt out.</strong> Use <a href="#analytics">Usage analytics</a> in the calculator for measurement, <strong>Privacy Settings</strong> where available for mobile consent choices, and <strong>Manage Cookie Settings</strong> on this page for website advertising. Withdrawal does not affect the lawfulness of earlier processing based on consent.</li>
+        <li><strong>Opt-Out of Ad "Sharing" (CCPA/CPRA):</strong> We do not sell personal data for money. To opt out of cross-context behavioral advertising ("sharing" under California law), decline advertising cookies in our banner or use the app’s Privacy Settings where available. You can also contact us using the address in section 8.</li>
         <li><strong>Lodge a Complaint:</strong> EEA/UK residents have the right to file a complaint with their local data protection supervisory authority.</li>
       </ul>
 
-      <h2>7. Children’s Privacy</h2>
+      <h2 id="age-protections">7. Children’s Privacy &amp; OS Age-Bracket Signals</h2>
       <p>
         The Service is not directed to children under the age of 13 (or under 16, or the applicable age of digital consent in your EEA member state) without verifiable parental consent. We do not knowingly collect personal data from children for personalized advertising, analytics tracking, or profiling. If you believe a child has provided personal data to us, please contact us so we can take appropriate action.
       </p>
+      <h3>7.1. Operating-System Age-Bracket Signals (iOS &amp; Android)</h3>
+      <p>
+        To comply with applicable age-assurance laws (including California's Digital Age Assurance Act, AB 1043), our mobile applications may request an operating-system or app-store age-bracket signal on launch and periodically during use via <strong>Apple's Declared Age Range</strong> framework (iOS) or <strong>Google Play's Age Signals API</strong> (Android). This check does not ask for your date of birth or use the optional information you enter for a tournament Team Sheet.
+      </p>
+      <ul>
+        <li><strong>Age-Appropriate Protections:</strong> We use the age signal to decide whether to enable Analytics, request ads or ask for tracking permission. These protections take priority over your Analytics preference.
+          <ul>
+            <li><strong>Under 13:</strong> All Google AdMob ad requests are blocked, Google Analytics for Firebase is disabled, and iOS App Tracking Transparency (ATT) prompts are suppressed.</li>
+            <li><strong>Ages 13–17 (and unconfirmed age signals in regulated regions):</strong> Google Analytics for Firebase is disabled, iOS ATT prompts are suppressed, and the app requests only non-personalized ads with a maximum content rating of <code>PG</code>.</li>
+          </ul>
+        </li>
+        <li><strong>How we handle age signals.</strong> We cache the age result in memory and periodically check it again. We do not save the raw response or age bracket to device storage or send either to Cano Labs or Firebase Analytics. To apply the protections above, we send Google UMP an under-age-of-consent flag and configure AdMob with age-related restrictions and an ad content rating.</li>
+      </ul>
 
-      <h2>8. Changes to This Policy & Contact</h2>
+      <h2 id="contact">8. Changes to This Policy &amp; Contact</h2>
       <p>
         We may update this Privacy Policy from time to time to reflect changes in our software, third-party SDKs, or legal requirements. Updates take effect when posted with a revised "Last updated" date at the top of this page.
       </p>
