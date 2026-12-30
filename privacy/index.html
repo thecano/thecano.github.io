@@ -174,7 +174,7 @@
   <main class="privacy-container">
     <article class="privacy-content">
       <h1>Privacy Policy - VGC Damage Calc</h1>
-      <div class="last-updated">Last updated: December 16, 2026</div>
+      <div class="last-updated">Last updated: December 30, 2026</div>
 
       <h2>1. General Information & Data Controller</h2>
       <p>
@@ -192,7 +192,8 @@
         <li><strong>No Registration Required:</strong> No user accounts or sign-in credentials are required to use the calculator.</li>
         <li><strong>No Sensitive Device Permissions:</strong> The Service does not request your device's GPS location, camera, microphone, contacts, or arbitrary local files (beyond standard browser/app cache for offline operation and saved preferences).</li>
         <li><strong>On-Device Calculator Processing:</strong> Pokémon spreads, EV/Stat Point allocations, movesets, items, and damage simulations you configure are processed locally on your device.</li>
-        <li><strong>Clipboard Access (Optional Showdown Import):</strong> When you use or enable Showdown team/set import, the Service may inspect your clipboard text locally in device memory to detect a valid Pokémon set format. Non-matching clipboard contents are immediately ignored and discarded. <strong>No clipboard text is ever stored, logged, or transmitted</strong> to Cano Labs, Firebase, analytics, crash reporting, or any third party. You can deny or revoke clipboard access at any time in your browser or OS settings.</li>
+        <li><strong>Clipboard Access (User-Initiated Showdown Import):</strong> Only when you explicitly tap a Showdown import action, the Service reads your clipboard text locally in device memory to parse a valid Pokémon set or team format. The Service does not automatically inspect your clipboard in the background or on app resume. Non-matching clipboard contents are immediately ignored and discarded, and <strong>no clipboard text is ever stored, logged, or transmitted</strong> to Cano Labs, Firebase, analytics, or any third party. You can deny or revoke clipboard access at any time in your browser or OS settings.</li>
+        <li><strong>Optional Local Team Sheet Registration Data:</strong> If you use the tournament Team Sheet PDF export, saving personal registration details (such as player name, date of birth, or Play! Pokémon ID) is disabled by default (opt-in). When enabled, those details remain strictly on your device, are excluded from Android cloud backups, and are never transmitted to Cano Labs or any third party.</li>
         <li><strong>No Keystroke or Input Session Replay:</strong> The Service does not run session replay tools that record your keystrokes, typed inputs, or clipboard contents.</li>
       </ul>
 
@@ -201,40 +202,50 @@
         Even though you do not create an account, delivering a website or fetching live format data requires standard network requests that transmit technical connection data (such as your IP address and device/browser headers). Under the EU/UK GDPR, IP addresses and pseudonymous device/app identifiers are treated as personal data.
       </p>
 
-      <h3>3.1. Web Hosting & Locally Self-Hosted Fonts</h3>
+      <h3>3.1. Web Hosting, Self-Hosted Fonts &amp; Web OCR Assets</h3>
       <ul>
-        <li><strong>Web Hosting (Firebase Hosting & GitHub Pages):</strong> Our web pages and application assets are served via GitHub Pages (<code>canolabs.dev</code>) and Firebase Hosting (<code>calc.canolabs.dev</code>). When your browser loads the site, these hosts process your IP address, timestamp, requested URL, and User-Agent header to deliver the page and protect against abuse/DDoS attacks. <em>Legal basis:</em> Performance of a requested service and legitimate interest in secure delivery (Art. 6(1)(b) &amp; Art. 6(1)(f) GDPR).</li>
-        <li><strong>Self-Hosted Typography:</strong> Web fonts (<code>Inter</code> and <code>Outfit</code>) on <code>canolabs.dev</code> are self-hosted directly from our own domain rather than loaded from external Google Fonts CDN servers, preventing unnecessary third-party font tracking connections.</li>
+        <li><strong>Web Hosting (Firebase Hosting &amp; GitHub Pages):</strong> Our web pages and application assets are served via GitHub Pages (<code>canolabs.dev</code>) and Firebase Hosting (<code>calc.canolabs.dev</code>). When your browser loads the site, these hosts process your IP address, timestamp, requested URL, and User-Agent header to deliver the page and protect against abuse/DDoS attacks. <em>Legal basis:</em> Performance of a requested service and legitimate interest in secure delivery (Art. 6(1)(b) &amp; Art. 6(1)(f) GDPR).</li>
+        <li><strong>Self-Hosted Typography &amp; On-Demand CJK Fonts:</strong> UI fonts (<code>Inter</code> and <code>Outfit</code>) are bundled in the app and self-hosted on our own domain. When you use Japanese, Korean, or Chinese locales (or export CJK Team Sheet PDFs), the app automatically downloads the required regional Noto Sans CJK font files directly from our first-party domain (<code>calc.canolabs.dev/fonts/</code>) and caches them locally. Runtime fetching from external Google Fonts CDN servers is disabled, preventing third-party font tracking connections.</li>
+        <li><strong>Self-Hosted Web OCR Assets:</strong> When you use screenshot import on the Web, optical character recognition (OCR) libraries and language models are loaded on demand from our own domain (<code>calc.canolabs.dev/ocr/</code>) and executed locally in your browser.</li>
       </ul>
 
-      <h3>3.2. Firebase Data Fetching (Legality Rules & Usage Statistics)</h3>
+      <h3>3.2. Firebase Data Fetching (Legality Rules &amp; Usage Statistics)</h3>
       <p>
-        To keep competitive format legality rulesets, Pokémon usage statistics, and meta reference data up to date, the application fetches public configuration and dataset files from <strong>Google Firebase</strong> (Cloud Firestore, Firebase Realtime Database, and/or Cloud Storage for Firebase).
+        To keep competitive format legality rulesets, Pokémon usage statistics, and meta reference data up to date, the application fetches public configuration and dataset files from <strong>Cloud Storage for Firebase</strong> (<code>firebasestorage.googleapis.com</code>).
       </p>
       <ul>
-        <li><strong>Data Processed:</strong> Only the standard HTTPS network metadata necessary to fulfill the request (IP address, request timestamp, and basic platform/client headers). No personal team spreads or clipboard contents are uploaded when reading these datasets.</li>
+        <li><strong>Data Processed:</strong> Only the standard HTTPS network metadata necessary to fulfill the request (IP address, request timestamp, and basic platform/client headers). No personal team spreads, cookies, or clipboard contents are uploaded when reading these datasets.</li>
         <li><strong>Legal Basis:</strong> Performance of a service you requested and legitimate interest in providing accurate, current format data (Art. 6(1)(b) &amp; Art. 6(1)(f) GDPR).</li>
       </ul>
 
       <h3>3.3. Google Analytics for Firebase</h3>
       <p>
-        We use <strong>Google Analytics for Firebase</strong> to understand overall feature usage, navigation flows, and general app performance.
+        We use <strong>Google Analytics for Firebase</strong> (with Google Signals disabled) to understand overall feature usage, navigation flows, and general app performance. We do <strong>not</strong> use Firebase Crashlytics or third-party crash/session-replay SDKs.
       </p>
       <ul>
-        <li><strong>Data Collected:</strong> Pseudonymous Firebase App Instance IDs, app interaction events (such as features used or calculations initiated), device model, OS version, language settings, and approximate country/city-level location derived from your IP address.</li>
-        <li><strong>Legal Basis:</strong> Where required by law (including the EEA, UK, and Switzerland), analytics identifiers are processed based on your <strong>opt-in consent</strong> (Art. 6(1)(a) GDPR), which you may withdraw at any time. Elsewhere, processing relies on our legitimate interest in improving the Service (Art. 6(1)(f) GDPR).</li>
-      </ul>
-
-      <h3>3.4. Firebase Crashlytics</h3>
-      <p>
-        We use <strong>Firebase Crashlytics</strong> to detect crashes, runtime exceptions, and stability regressions in our applications.
-      </p>
-      <ul>
-        <li><strong>Data Collected:</strong> Crash stack traces, Crashlytics Installation UUIDs, device hardware/OS version, app version, and general system state at the time of a crash. We do not log your clipboard contents or personal input strings into Crashlytics.</li>
-        <li><strong>Legal Basis:</strong> Legitimate interest in maintaining application security, stability, and reliability (Art. 6(1)(f) GDPR), or consent where required by applicable law.</li>
+        <li><strong>Data Collected:</strong> Pseudonymous Firebase App Instance IDs, minimized allowlisted app interaction events (such as features used or calculations initiated), device model, OS version, language settings, and approximate country/city-level location derived from your IP address.</li>
+        <li><strong>Legal Basis:</strong> Analytics collection starts disabled by default and is enabled only with your explicit <strong>opt-in consent</strong> (Art. 6(1)(a) GDPR) where available, which you may withdraw at any time in Privacy Settings.</li>
       </ul>
       <p>
         Google LLC / Google Ireland Limited acts as our data processor for Firebase services under the Google Cloud / Firebase Data Processing Addendum. For details, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy &amp; Terms</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.
+      </p>
+
+      <h3>3.4. User-Initiated Third-Party Data Sources</h3>
+      <p>
+        Certain optional features connect directly from your device to independent third-party APIs or websites <strong>only when you actively invoke those features</strong> (they do not run automatically on app startup). Because these requests go directly to third-party servers, those providers receive standard HTTPS connection metadata (including your IP address and HTTP headers) under their own privacy policies:
+      </p>
+      <ul>
+        <li><strong>Limitless TCG (<code>play.limitlesstcg.com</code>):</strong> Contacted when you open the Limitless tournament browser or standings view to fetch live public VGC tournament listings and standings. Public player names and team lists returned by Limitless are displayed ephemerally on your device and are not stored on Cano Labs servers.</li>
+        <li><strong>Champions Battle Data (<code>championsbattledata.com</code>):</strong> Contacted when you view Pokémon Champions usage statistics or enrich an imported Limitless team in Champions mode to download public usage statistics (cached locally with ETag revalidation).</li>
+        <li><strong>Pokepaste &amp; VRPastes (<code>pokepast.es</code>, <code>vrpastes.com</code>):</strong> Contacted only when you explicitly paste a Pokepaste or VRPastes URL to import a Pokémon team.</li>
+      </ul>
+      <p>
+        <em>Legal basis:</em> Performance of the specific feature you requested (Art. 6(1)(b) GDPR).
+      </p>
+
+      <h3>3.5. Voluntary Bug Reports</h3>
+      <p>
+        If you choose to submit a bug report through the in-app Support menu, the description you write—together with basic technical context (app version, build number, platform, and UTC timestamp)—is sent via HTTPS to <strong>Google Forms</strong> (<code>docs.google.com/forms</code>) so we can diagnose and fix the issue. Please do not include personal or sensitive information in bug descriptions. <em>Legal basis:</em> Your voluntary submission / request for support (Art. 6(1)(a) &amp; Art. 6(1)(b) GDPR).
       </p>
 
       <h2>4. Advertising, Cookies & Consent Management</h2>
@@ -252,9 +263,9 @@
         <li><strong>Managing or Revoking Mobile Consent:</strong> Open the app's bottom navigation sheet or settings menu and select <strong>"Privacy Settings"</strong> at any time to review or withdraw your consent. You can also reset or limit ad tracking in your iOS/Android system settings.</li>
       </ul>
 
-      <h3>4.2. Google AdSense & Web Cookie Preferences</h3>
+      <h3>4.2. Google AdSense &amp; Web Cookie Preferences</h3>
       <p>
-        Our web pages (<a href="https://canolabs.dev/">canolabs.dev</a> and <a href="https://calc.canolabs.dev/" target="_blank" rel="noopener">calc.canolabs.dev</a>) use Google AdSense to display advertisements.
+        Our informational web pages on <a href="https://canolabs.dev/">canolabs.dev</a> use Google AdSense to display advertisements. The web calculator application (<a href="https://calc.canolabs.dev/" target="_blank" rel="noopener">calc.canolabs.dev</a>) does <strong>not</strong> load Google AdSense scripts or advertising cookies.
       </p>
       <ul>
         <li><strong>Consent-Gated Loading:</strong> On <code>canolabs.dev</code>, Google AdSense scripts and advertising cookies are <strong>blocked until you click "Accept"</strong> in our cookie banner. If you click <strong>"Decline"</strong>, AdSense advertising scripts are not loaded on that page.</li>
@@ -280,7 +291,7 @@
       <h2>5. International Transfers & Data Retention</h2>
       <ul>
         <li><strong>International Data Transfers:</strong> Because our service providers (Google/Firebase and GitHub) operate global infrastructure including servers in the United States, technical data may be transferred outside the EEA/UK. Where applicable, these transfers rely on the EU-US Data Privacy Framework (DPF), UK Extension, Swiss-US DPF, or European Commission Standard Contractual Clauses (SCCs).</li>
-        <li><strong>Data Retention:</strong> Local calculator data remains solely on your device until you clear your browser storage or uninstall the app. Server access logs are retained briefly for security/operations. Firebase Crashlytics crash logs are generally retained for up to 90 days, and Google Analytics for Firebase event data is retained according to our configured Firebase retention window (2 to 14 months) before automatic deletion or aggregation.</li>
+        <li><strong>Data Retention:</strong> Local calculator data remains solely on your device until you clear your browser storage or uninstall the app. Server access logs are retained briefly for security/operations. Google Analytics for Firebase event data (when consented) is retained according to our configured Firebase retention window (2 to 14 months) before automatic deletion or aggregation.</li>
       </ul>
 
       <h2>6. Your Privacy Rights (GDPR & US State Laws)</h2>
