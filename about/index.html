@@ -4,113 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  
+
   <!-- Primary SEO Metadata -->
-  <title>About Us - VGC Damage Calc</title>
-  <meta name="description" content="Learn about Cano Labs and the VGC Damage Calculator for Pokémon Champions. Built by competitive players for precise calculations.">
+  <title>About — Cano Labs</title>
+  <meta name="description" content="About Cano Labs: indie competitive Pokémon tools built by Cano, including VGC Damage Calculator, Metadata, and LatAm VGC Hub.">
   <meta name="author" content="thecano">
   <link rel="canonical" href="https://canolabs.dev/about/">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://canolabs.dev/about/">
-  <meta property="og:title" content="About Us - VGC Damage Calc">
-  <meta property="og:description" content="Learn about Cano Labs and the VGC Damage Calculator for Pokémon Champions. Built by competitive players for precise calculations.">
+  <meta property="og:title" content="About — Cano Labs">
+  <meta property="og:description" content="About Cano Labs: indie competitive Pokémon tools built by Cano, including VGC Damage Calculator, Metadata, and LatAm VGC Hub.">
   <meta property="og:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary">
   <meta property="twitter:url" content="https://canolabs.dev/about/">
-  <meta property="twitter:title" content="About Us - VGC Damage Calc">
-  <meta property="twitter:description" content="Learn about Cano Labs and the VGC Damage Calculator for Pokémon Champions. Built by competitive players for precise calculations.">
+  <meta property="twitter:title" content="About — Cano Labs">
+  <meta property="twitter:description" content="About Cano Labs: indie competitive Pokémon tools built by Cano, including VGC Damage Calculator, Metadata, and LatAm VGC Hub.">
   <meta property="twitter:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Stylesheet & Favicon -->
   <link rel="stylesheet" href="../styles.css">
   <link rel="icon" type="image/png" href="../assets/icon/icon.png">
-
-  <style>
-    .about-container {
-      max-width: 800px;
-      margin: 4rem auto;
-      padding: 0 1.5rem;
-    }
-    .about-content {
-      background-color: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: var(--radius-lg);
-      padding: 3.5rem;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.025);
-    }
-    .about-content h1 {
-      font-size: 2.25rem;
-      margin-bottom: 0.5rem;
-      color: var(--text-main);
-    }
-    .about-content .subtitle {
-      font-size: 1.1rem;
-      color: var(--text-light);
-      margin-bottom: 2.5rem;
-      border-bottom: 1px solid var(--card-border);
-      padding-bottom: 1rem;
-    }
-    .about-content h2 {
-      font-size: 1.5rem;
-      margin-top: 2.5rem;
-      margin-bottom: 1.25rem;
-      color: var(--text-main);
-      font-family: var(--font-display);
-      font-weight: 700;
-    }
-    .about-content p {
-      font-size: 0.975rem;
-      color: var(--text-muted);
-      line-height: 1.75;
-      margin-bottom: 1.25rem;
-    }
-    .about-content ul {
-      margin-bottom: 1.25rem;
-      padding-left: 1.5rem;
-      color: var(--text-muted);
-    }
-    .about-content li {
-      margin-bottom: 0.5rem;
-      line-height: 1.6;
-      font-size: 0.975rem;
-    }
-    .about-content a {
-      color: var(--color-primary);
-      text-decoration: none;
-      font-weight: 500;
-      transition: var(--transition-fast);
-    }
-    .about-content a:hover {
-      text-decoration: underline;
-    }
-    @media (max-width: 600px) {
-      .about-container {
-        margin: 2rem auto;
-      }
-      .about-content {
-        padding: 1.75rem;
-        border-radius: var(--radius-md);
-      }
-      .about-content h1 {
-        font-size: 1.8rem;
-      }
-      .about-content h2 {
-        font-size: 1.3rem;
-        margin-top: 2rem;
-      }
-    }
-  </style>
 </head>
 <body>
 
   <!-- NAVBAR -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Primary navigation">
     <div class="container navbar-container">
       <a href="../" class="logo">
+        <span class="logo-mark" aria-hidden="true">CL</span>
         <span class="logo-accent">Cano Labs</span>
       </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -121,50 +46,58 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="../#projects">Projects</a></li>
         <li><a href="../calculator/">Damage Calc</a></li>
-        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener" style="color: var(--color-accent); font-weight: 600;">LatAm Hub ↗</a></li>
+        <li><a href="https://metadata.canolabs.dev" target="_blank" rel="noopener">Metadata</a></li>
+        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm Hub</a></li>
         <li><a href="../guides/">Guides</a></li>
+        <li><a href="../about/" aria-current="page">About</a></li>
         <li><a href="../contact/">Contact</a></li>
-        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Web Calc</a></li>
+        <li><a href="../#projects" class="btn-navbar">See projects</a></li>
       </ul>
     </div>
   </nav>
 
   <!-- CONTENT -->
-  <main class="about-container">
-    <article class="about-content">
+  <main class="page-shell">
+    <article class="page-card">
       <h1>About Cano Labs</h1>
-      <div class="subtitle">Precision software and community infrastructure for competitive Pokémon.</div>
+      <p class="page-subtitle">Indie tools and community projects for competitive Pokémon, built by Cano.</p>
 
       <p>
-        <strong>Cano Labs</strong> is an independent software studio dedicated to creating high-performance tools, utilities, and applications for competitive gaming communities. Founded by active VGC competitors and software engineers, we specialize in building fast, mathematically accurate software that assists players in preparation, theorycrafting, live-match decision making, and circuit participation.
+        <strong>Cano Labs</strong> is where I ship the competitive Pokémon tools I build in my spare time. I'm a software engineer and VGC player, and most of these projects started because I needed something faster, cleaner, or better suited to how I actually prep for tournaments.
       </p>
 
-      <h2>Our Ecosystem</h2>
+      <h2>What I've built</h2>
       <p>
-        Cano Labs maintains two core flagship initiatives:
+        Right now I maintain three main apps and a short-form channel:
       </p>
       <ul>
         <li>
-          <strong><a href="../calculator/">VGC Damage Calculator for Pokémon Champions:</a></strong> A bespoke damage calculation engine built specifically for the Champions league. It natively supports the 66 Stat Points (SP) allocation rules, 32 SP caps, dynamic Mega Evolutions, and runs 100% offline via native iOS and Android applications.
+          <strong><a href="../calculator/">VGC Damage Calculator for Pokémon Champions:</a></strong> A custom damage calc built for the Champions ruleset. It handles the 66 Stat Points (SP) budget, 32 SP caps, dynamic Mega Evolutions, and runs 100% offline on iOS and Android.
         </li>
         <li>
-          <strong><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub:</a></strong> The unified competitive platform for Pokémon VGC in Latin America (Chile, Brazil, Mexico, Peru, and Argentina). Centralizing tournament discovery, official Championship Points (CP) tracking, player rankings, Open Team Sheet (OTS) generation, and verified Tournament Organizer (TO) portals.
+          <strong><a href="https://metadata.canolabs.dev" target="_blank" rel="noopener">Metadata:</a></strong> A free Pokémon Champions tournament analytics platform that keeps Official Masters majors and Limitless Open events separate, with metagame rankings, a team and core explorer, a custom matchup matrix, and regulation trends.
+        </li>
+        <li>
+          <strong><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub:</a></strong> A competitive hub for the Latin American VGC community (Chile, Brazil, Mexico, Peru, and Argentina), with a tournament calendar, CP tracking, leaderboards, an Open Team Sheet (OTS) generator, and tools for local organizers.
+        </li>
+        <li>
+          <strong>VGC Minute:</strong> 60-second Pokémon Champions damage and matchup breakdowns powered by my calculator pipeline, published as <code>@vgc.minute</code> on <a href="https://www.youtube.com/channel/UCl0KfNk3aWwTyr3r7h1ef_A/videos" target="_blank" rel="noopener">YouTube</a>, <a href="https://www.tiktok.com/@vgc.minute" target="_blank" rel="noopener">TikTok</a>, and <a href="https://www.instagram.com/vgc.minute" target="_blank" rel="noopener">Instagram</a>.
         </li>
       </ul>
 
-      <h2>Our Engineering Standards</h2>
+      <h2>How I like to build things</h2>
       <p>
-        Our combined experience on tournament stages guides our technical philosophy:
+        Playing in real tournaments shapes most of the decisions behind these apps:
       </p>
       <ul>
-        <li><strong>Mathematical Precision:</strong> In competitive VGC, single-digit rolls and kicker tables decide qualifications. We verify all formulas against actual game code and official Play! Pokémon rules.</li>
-        <li><strong>Offline Accessibility:</strong> Tournament halls often suffer from cellular congestion. Our calculation tools operate without relying on network connectivity.</li>
-        <li><strong>Performance First:</strong> Battle timers and tournament prep require immediacy. We optimize for lean bundles, sub-second loads, and zero tracking bloat.</li>
-        <li><strong>Community & Circuit Driven:</strong> We work directly with grassroots Tournament Organizers and community leaders across Latin America to provide open, accessible infrastructure.</li>
+        <li><strong>Accurate math:</strong> Single-digit damage rolls and CP kicker cutoffs matter. I check every formula against actual game behavior and official Play! Pokémon rules.</li>
+        <li><strong>Offline-first:</strong> Tournament venues almost always have spotty signal, so the mobile calculator keeps its data local and works without internet.</li>
+        <li><strong>Fast and lightweight:</strong> Turn timers don't wait. I try to keep bundles lean, loads quick, and flows down to as few taps as possible.</li>
+        <li><strong>Community-driven:</strong> Most features come straight from talking with local players and Tournament Organizers across Latin America.</li>
       </ul>
 
       <p>
-        If you have feedback, feature requests, or partnership inquiries, please visit our <a href="../contact/">Contact Page</a> or reach out directly via email.
+        If you have feedback, found a bug, or want to collaborate on a tournament project, head over to the <a href="../contact/">Contact page</a> or send me an email directly.
       </p>
     </article>
   </main>
@@ -172,19 +105,22 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-logo">
-        <a href="../" style="color: inherit; text-decoration: none;"><span style="color: var(--color-primary);">Cano Labs</span></a> · Competitive Pokémon Software
+      <div class="footer-top">
+        <div class="footer-logo">
+          <a href="../" style="color: inherit; text-decoration: none;"><span>Cano Labs</span></a> · Indie Pokémon tools
+        </div>
+        <ul class="footer-links">
+          <li><a href="../#projects">Projects</a></li>
+          <li><a href="../calculator/">Damage Calculator</a></li>
+          <li><a href="https://metadata.canolabs.dev" target="_blank" rel="noopener">Metadata</a></li>
+          <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub</a></li>
+          <li><a href="../guides/">Guides</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../contact/">Contact</a></li>
+          <li><a href="../terms/">Terms</a></li>
+          <li><a href="../privacy/">Privacy</a></li>
+        </ul>
       </div>
-      <ul class="footer-links">
-        <li><a href="../#projects">Projects</a></li>
-        <li><a href="../calculator/">Damage Calc</a></li>
-        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub</a></li>
-        <li><a href="../guides/">Guides</a></li>
-        <li><a href="../about/">About Us</a></li>
-        <li><a href="../contact/">Contact</a></li>
-        <li><a href="../terms/">Terms of Service</a></li>
-        <li><a href="../privacy/">Privacy Policy</a></li>
-      </ul>
       <p class="footer-disclaimer">
         Disclaimer: Cano Labs tools are unofficial and not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
       </p>

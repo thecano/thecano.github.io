@@ -7,8 +7,8 @@
   
   <!-- Primary SEO Metadata -->
   <title>Cano Labs - Competitive Pokémon Software & Infrastructure</title>
-  <meta name="description" content="Cano Labs builds precision tools, battle simulation engines, and tournament circuit infrastructure for competitive Pokémon, including the Champions Damage Calculator and LatAm VGC Hub.">
-  <meta name="keywords" content="Cano Labs, Pokémon Champions, VGC Damage Calculator, LatAm VGC Hub, competitive Pokémon, Pokémon tournament calendar, Showdown import, OTS generator, Pokémon VGC Latin America">
+  <meta name="description" content="Cano Labs builds precision tools, tournament analytics, and circuit infrastructure for competitive Pokémon, including the Champions Damage Calculator, Metadata, and LatAm VGC Hub.">
+  <meta name="keywords" content="Cano Labs, Pokémon Champions, VGC Damage Calculator, Metadata Pokémon analytics, VGC matchup matrix, LatAm VGC Hub, competitive Pokémon, Pokémon tournament calendar, Showdown import, OTS generator, Pokémon VGC Latin America">
   <meta name="author" content="thecano">
   <link rel="canonical" href="https://canolabs.dev/">
 
@@ -16,14 +16,14 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://canolabs.dev/">
   <meta property="og:title" content="Cano Labs - Competitive Pokémon Software & Infrastructure">
-  <meta property="og:description" content="Precision tools, battle simulation engines, and circuit infrastructure for competitive Pokémon. Home of the Champions Damage Calculator and LatAm VGC Hub.">
+  <meta property="og:description" content="Precision tools, tournament analytics, and circuit infrastructure for competitive Pokémon. Home of the Champions Damage Calculator, Metadata, and LatAm VGC Hub.">
   <meta property="og:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://canolabs.dev/">
   <meta property="twitter:title" content="Cano Labs - Competitive Pokémon Software & Infrastructure">
-  <meta property="twitter:description" content="Precision tools, battle simulation engines, and circuit infrastructure for competitive Pokémon. Home of the Champions Damage Calculator and LatAm VGC Hub.">
+  <meta property="twitter:description" content="Precision tools, tournament analytics, and circuit infrastructure for competitive Pokémon. Home of the Champions Damage Calculator, Metadata, and LatAm VGC Hub.">
   <meta property="twitter:image" content="https://canolabs.dev/assets/icon/icon.png">
 
   <!-- Stylesheet & Favicon -->
@@ -43,7 +43,10 @@
         "logo": "https://canolabs.dev/assets/icon/icon.png",
         "description": "Independent software studio engineering precision tools, simulation engines, and tournament infrastructure for competitive Pokémon.",
         "sameAs": [
-          "https://github.com/canolabs"
+          "https://github.com/canolabs",
+          "https://www.youtube.com/channel/UCl0KfNk3aWwTyr3r7h1ef_A/videos",
+          "https://www.tiktok.com/@vgc.minute",
+          "https://www.instagram.com/vgc.minute"
         ]
       },
       {
@@ -53,6 +56,17 @@
         "operatingSystem": "Android, iOS, Web",
         "applicationCategory": "GameApplication",
         "url": "https://canolabs.dev/calculator/",
+        "author": {
+          "@id": "https://canolabs.dev/#organization"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://metadata.canolabs.dev/#app",
+        "name": "Metadata",
+        "applicationCategory": "SportsApplication, GameApplication",
+        "url": "https://metadata.canolabs.dev",
+        "description": "Free Pokémon Champions tournament analytics with metagame rankings, team and core explorer, custom matchup matrix, and regulation trends.",
         "author": {
           "@id": "https://canolabs.dev/#organization"
         }
@@ -75,9 +89,10 @@
 <body>
 
   <!-- NAVBAR -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Primary navigation">
     <div class="container navbar-container">
       <a href="./" class="logo">
+        <span class="logo-mark" aria-hidden="true">CL</span>
         <span class="logo-accent">Cano Labs</span>
       </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -87,301 +102,462 @@
       </button>
       <ul class="nav-links" id="nav-links">
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#standards">Standards</a></li>
+        <li><a href="#standards">How I build</a></li>
         <li><a href="guides/">Guides</a></li>
         <li><a href="about/">About</a></li>
         <li><a href="contact/">Contact</a></li>
-        <li><a href="https://calc.canolabs.dev/" class="btn-navbar">Use Damage Calc</a></li>
+        <li><a href="#projects" class="btn-navbar">See projects</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- STUDIO HERO SECTION -->
-  <header class="container studio-hero">
-    <div class="studio-tag">
-      <span class="studio-tag-pulse"></span>
-      Cano Labs · Software Studio
-    </div>
-    <h1 class="studio-hero-title">
-      Precision Software for <br>
-      <span style="color: var(--color-primary);">Competitive Pokémon</span>
-    </h1>
-    <p class="studio-hero-subtitle">
-      We engineer format-accurate battle simulation engines, regional circuit infrastructure, and offline-first utilities built for competitive players and tournament organizers.
-    </p>
-    <div class="studio-hero-ctas">
-      <a href="#projects" class="btn btn-primary">
-        Explore Flagship Projects ↓
-      </a>
-      <a href="guides/" class="btn btn-secondary">
-        Browse Format Guides →
-      </a>
+  <!-- HUB HERO SECTION -->
+  <header class="hub-hero">
+    <div class="container hub-hero-grid">
+      <div>
+        <p class="hub-hero-kicker">Cano Labs · Built by Cano</p>
+        <h1 class="hub-hero-title">Tools I build for competitive Pokémon</h1>
+        <p class="hub-hero-subtitle">
+          I'm a software engineer and VGC player building fast, offline-first tools, battle engines, and community utilities for players and local tournament organizers.
+        </p>
+        <div class="hub-hero-actions">
+          <a href="#projects" class="btn btn-primary">See what I've built</a>
+          <a href="guides/" class="btn btn-secondary">Read the guides</a>
+        </div>
+      </div>
+
+      <!-- Above-the-fold Live Product Directory -->
+      <aside class="directory-panel" aria-label="Projects directory">
+        <div class="directory-panel-header">
+          <span>Things I've built</span>
+          <span class="directory-count">3 apps · 1 channel</span>
+        </div>
+        <ul class="directory-list">
+          <li class="directory-item">
+            <a href="https://calc.canolabs.dev/" class="directory-link">
+              <span class="directory-name">
+                <span class="directory-dot directory-dot-calc" aria-hidden="true"></span>
+                VGC Damage Calculator
+              </span>
+              <span class="directory-summary">66 SP calc, Mega toggles, offline mobile apps</span>
+              <span class="directory-meta">Web / iOS / Android</span>
+            </a>
+          </li>
+          <li class="directory-item">
+            <a href="https://metadata.canolabs.dev" target="_blank" rel="noopener" class="directory-link">
+              <span class="directory-name">
+                <span class="directory-dot directory-dot-meta" aria-hidden="true"></span>
+                Metadata
+              </span>
+              <span class="directory-summary">Champions tournament analytics, cores &amp; matchup matrix</span>
+              <span class="directory-meta">EN · Web</span>
+            </a>
+          </li>
+          <li class="directory-item">
+            <a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener" class="directory-link">
+              <span class="directory-name">
+                <span class="directory-dot directory-dot-hub" aria-hidden="true"></span>
+                LatAm VGC Hub
+              </span>
+              <span class="directory-summary">Tournament calendar, CP kickers, OTS &amp; TO tools</span>
+              <span class="directory-meta">ES / PT · Web</span>
+            </a>
+          </li>
+          <li class="directory-item">
+            <a href="#vgc-minute" class="directory-link">
+              <span class="directory-name">
+                <span class="directory-dot directory-dot-labs" aria-hidden="true"></span>
+                VGC Minute
+              </span>
+              <span class="directory-summary">60-second Champions calc &amp; matchup breakdowns</span>
+              <span class="directory-meta">YT / TT / IG</span>
+            </a>
+          </li>
+        </ul>
+      </aside>
     </div>
   </header>
 
-  <!-- FLAGSHIP PROJECTS SECTION -->
-  <section class="section projects-section" id="projects">
-    <div class="container">
-      <div class="section-header-center">
-        <span class="section-label">Ecosystem Portfolio</span>
-        <h2>Our Flagship Projects</h2>
-        <p>Software designed specifically to address the nuances of modern competitive Pokémon play and tournament operations.</p>
-      </div>
+  <main>
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header-left">
+          <h2>Projects</h2>
+          <p>Apps and utilities born out of my own tournament prep and the gaps I ran into playing VGC.</p>
+        </div>
 
-      <div class="projects-grid">
-        
-        <!-- CARD 1: VGC Damage Calculator -->
-        <article class="project-card project-card-calc">
-          <div class="project-header-top">
-            <span class="project-badge badge-calc">Calculation Engine</span>
-            <span class="project-status">Web · iOS · Android</span>
-          </div>
+        <div class="flagship-stack">
 
-          <h3 class="project-title">
-            <span>⚔️</span> VGC Damage Calculator
-          </h3>
-          <p class="project-desc">
-            A fast, lightweight calculation engine built specifically for the unique rules of Pokémon Champions. Computes exact damage rolls, allocates 66 Stat Points, and operates completely offline during live tournaments.
-          </p>
+          <!-- PRODUCT 1: VGC Damage Calculator -->
+          <article class="flagship-panel">
+            <div class="flagship-body">
+              <div class="flagship-top">
+                <span class="product-category category-calc">Damage calc</span>
+                <span class="product-platforms-inline">Web · iOS · Android · 4.9★</span>
+              </div>
 
-          <ul class="project-features">
-            <li class="project-feature-item">
-              <span class="feature-bullet-calc">✓</span>
-              <span><strong>66 Stat Points (SP) Engine:</strong> Custom allocation math replacing EVs/IVs with up to 32 SP per stat.</span>
-            </li>
-            <li class="project-feature-item">
-              <span class="feature-bullet-calc">✓</span>
-              <span><strong>Dynamic Mega Evolutions:</strong> Instant stat, typing, and ability toggles during damage simulations.</span>
-            </li>
-            <li class="project-feature-item">
-              <span class="feature-bullet-calc">✓</span>
-              <span><strong>Double-Targeting & Showdown Import:</strong> Combined rolls and one-tap clipboard set imports.</span>
-            </li>
-            <li class="project-feature-item">
-              <span class="feature-bullet-calc">✓</span>
-              <span><strong>4.9★ Offline Mobile Apps:</strong> Standalone iOS and Android apps that require zero tournament hall Wi-Fi.</span>
-            </li>
-          </ul>
+              <h3 class="flagship-title">VGC Damage Calculator</h3>
+              <p class="flagship-desc">
+                A fast, lightweight damage calculator made specifically for Pokémon Champions. It handles the 66 Stat Points rules, computes exact rolls, and runs completely offline during live tournaments.
+              </p>
 
-          <div class="project-platforms">
-            <span class="platform-pill">Web App</span>
-            <span class="platform-pill">iOS App Store</span>
-            <span class="platform-pill">Google Play</span>
-            <span class="platform-pill">Pokémon Champions</span>
-            <span class="platform-pill">Offline Ready</span>
-          </div>
+              <ul class="flagship-features">
+                <li>
+                  <strong>66 Stat Points (SP) math</strong>
+                  Custom allocation replacing EVs/IVs with up to 32 SP per stat.
+                </li>
+                <li>
+                  <strong>Dynamic Mega Evolutions</strong>
+                  Flip Mega forms mid-calc to update stats, typing, and abilities right away.
+                </li>
+                <li>
+                  <strong>Double-targeting &amp; Showdown import</strong>
+                  Combined KO rolls plus one-tap clipboard imports from Showdown.
+                </li>
+                <li>
+                  <strong>Offline mobile apps</strong>
+                  Standalone iOS and Android apps that don't care about tournament hall Wi-Fi.
+                </li>
+              </ul>
 
-          <div class="project-actions">
-            <a href="https://calc.canolabs.dev/" class="btn btn-primary">
-              Launch Web Calculator ↗
-            </a>
-            <div class="project-actions-row">
-              <a href="calculator/" class="btn btn-secondary">
-                View Mobile Apps & Features →
-              </a>
+              <div class="platform-pills">
+                <span class="platform-pill">Web App</span>
+                <span class="platform-pill">iOS App Store</span>
+                <span class="platform-pill">Google Play</span>
+                <span class="platform-pill">Pokémon Champions</span>
+                <span class="platform-pill">Offline Ready</span>
+              </div>
+
+              <div class="flagship-actions">
+                <a href="https://calc.canolabs.dev/" class="btn btn-cobalt">Open web calc</a>
+                <a href="calculator/" class="btn btn-secondary">Mobile apps &amp; details</a>
+              </div>
             </div>
-          </div>
-        </article>
 
-        <!-- CARD 2: LatAm VGC Hub -->
-        <article class="project-card project-card-hub">
-          <div class="project-header-top">
-            <span class="project-badge badge-hub">Circuit Platform</span>
-            <span class="project-status">Latin America · ES / PT</span>
-          </div>
-
-          <h3 class="project-title">
-            <span>🏆</span> LatAm VGC Hub
-          </h3>
-          <p class="project-desc">
-            The unified competitive VGC platform for Latin America. Centralizes tournament discovery, official Championship Points (CP) tracking, player leaderboards, and Open Team Sheet (OTS) generation for players and Tournament Organizers.
-          </p>
-
-          <ul class="project-features">
-            <li class="project-feature-item">
-              <span class="feature-bullet-hub">✓</span>
-              <span><strong>Tournament Calendar:</strong> Filter premier challenges, midseason showdowns, regionals, and grassroots cups.</span>
-            </li>
-            <li class="project-feature-item">
-              <span class="feature-bullet-hub">✓</span>
-              <span><strong>CP Leaderboards & Kickers:</strong> Automated Play! Pokémon kicker point calculations and verified rankings.</span>
-            </li>
-            <li class="project-feature-item">
-              <span class="feature-bullet-hub">✓</span>
-              <span><strong>Printable OTS Generator:</strong> Showdown parser exporting official Play! Pokémon team sheets.</span>
-            </li>
-            <li class="project-feature-item">
-              <span class="feature-bullet-hub">✓</span>
-              <span><strong>Organizer (TO) Portal:</strong> Dedicated result submission and admin verification system for regional organizers.</span>
-            </li>
-          </ul>
-
-          <div class="project-platforms">
-            <span class="platform-pill">Web Platform</span>
-            <span class="platform-pill">Astro 5 + React</span>
-            <span class="platform-pill">Play! Pokémon OTS</span>
-            <span class="platform-pill">Chile · Brazil · Mexico · Peru · Argentina</span>
-          </div>
-
-          <div class="project-actions">
-            <a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener" class="btn btn-primary" style="background-color: var(--color-accent);">
-              Explore LatAm VGC Hub ↗
-            </a>
-            <div class="project-actions-row">
-              <a href="https://latam-vgc-hub.canolabs.dev/calendar" target="_blank" rel="noopener" class="btn btn-secondary">
-                View Calendar
-              </a>
-              <a href="https://latam-vgc-hub.canolabs.dev/teamsheet" target="_blank" rel="noopener" class="btn btn-secondary">
-                OTS Generator
-              </a>
+            <div class="flagship-stage">
+              <div class="stage-calc-frame">
+                <img src="assets/screenshots/01_calculator_matchup.png" alt="VGC Damage Calculator matchup interface on mobile" loading="lazy">
+              </div>
+              <p class="stage-caption">calc.canolabs.dev · Offline mobile &amp; web</p>
             </div>
+          </article>
+
+          <!-- PRODUCT 2: Metadata -->
+          <article class="flagship-panel">
+            <div class="flagship-body">
+              <div class="flagship-top">
+                <span class="product-category category-meta">Meta analytics</span>
+                <span class="product-platforms-inline">Web · Official Majors &amp; Open · Free</span>
+              </div>
+
+              <h3 class="flagship-title">Metadata</h3>
+              <p class="flagship-desc">
+                Free Pokémon Champions tournament analytics built for real event prep. Browse official Masters majors and Limitless Open tournaments separately, trace every percentage back to actual teams and rounds, and test core matchups against observed results.
+              </p>
+
+              <ul class="flagship-features">
+                <li>
+                  <strong>Metagame &amp; Pokémon stats</strong>
+                  Usage, win rates, Day 2 / Top Cut conversion, items, moves, and teammates with visible sample sizes.
+                </li>
+                <li>
+                  <strong>Team &amp; core explorer</strong>
+                  Filter rosters by required or excluded Pokémon, items, and moves, with Showdown export and core stats.
+                </li>
+                <li>
+                  <strong>Custom matchup matrix</strong>
+                  Compare up to six custom cores head-to-head and inspect the exact rounds behind every record.
+                </li>
+                <li>
+                  <strong>Regulation trends</strong>
+                  Track how Pokémon and pairs shift in usage or win rate across ranked events with shareable filter URLs.
+                </li>
+              </ul>
+
+              <div class="platform-pills">
+                <span class="platform-pill">Web App</span>
+                <span class="platform-pill">Pokémon Champions</span>
+                <span class="platform-pill">Official Majors</span>
+                <span class="platform-pill">Limitless Open</span>
+                <span class="platform-pill">No Ads · Free</span>
+              </div>
+
+              <div class="flagship-actions">
+                <a href="https://metadata.canolabs.dev" target="_blank" rel="noopener" class="btn btn-steel">Open Metadata</a>
+                <a href="https://metadata.canolabs.dev/#view=Tournaments" target="_blank" rel="noopener" class="btn btn-secondary">Tournaments</a>
+                <a href="https://metadata.canolabs.dev/#view=Teams" target="_blank" rel="noopener" class="btn btn-secondary">Team explorer</a>
+              </div>
+            </div>
+
+            <div class="flagship-stage">
+              <div class="hub-modules-board">
+                <div class="hub-modules-header hub-modules-header-meta">
+                  <span>What's inside</span>
+                  <span class="mono-data">metadata</span>
+                </div>
+                <ul class="hub-modules-list">
+                  <li>
+                    <span class="hub-module-name">Metagame Overview</span>
+                    <span class="hub-module-meta">Usage · Win rate · Day 2</span>
+                  </li>
+                  <li>
+                    <span class="hub-module-name">Tournament Directory</span>
+                    <span class="hub-module-meta">Majors &amp; Limitless Open</span>
+                  </li>
+                  <li>
+                    <span class="hub-module-name">Team &amp; Core Explorer</span>
+                    <span class="hub-module-meta">Cores · OTS · Showdown</span>
+                  </li>
+                  <li>
+                    <span class="hub-module-name">Matchup Matrix &amp; Trends</span>
+                    <span class="hub-module-meta">Head-to-head · Shifts</span>
+                  </li>
+                </ul>
+              </div>
+              <p class="stage-caption">metadata.canolabs.dev</p>
+            </div>
+          </article>
+
+          <!-- PRODUCT 3: LatAm VGC Hub -->
+          <article class="flagship-panel">
+            <div class="flagship-body">
+              <div class="flagship-top">
+                <span class="product-category category-hub">Community hub</span>
+                <span class="product-platforms-inline">Latin America · ES / PT</span>
+              </div>
+
+              <h3 class="flagship-title">LatAm VGC Hub</h3>
+              <p class="flagship-desc">
+                A competitive VGC hub for Latin America. It brings together local tournaments, official Championship Points (CP) tracking, leaderboards, and printable Open Team Sheets (OTS) for players and organizers.
+              </p>
+
+              <ul class="flagship-features">
+                <li>
+                  <strong>Tournament calendar</strong>
+                  Filter premier challenges, midseason showdowns, regionals, and grassroots cups.
+                </li>
+                <li>
+                  <strong>CP leaderboards &amp; kickers</strong>
+                  Automated Play! Pokémon kicker calculations and verified standings.
+                </li>
+                <li>
+                  <strong>Printable OTS generator</strong>
+                  Paste a Showdown team and export an official Play! Pokémon team sheet.
+                </li>
+                <li>
+                  <strong>Organizer (TO) tools</strong>
+                  Result submission and verification built for local regional organizers.
+                </li>
+              </ul>
+
+              <div class="platform-pills">
+                <span class="platform-pill">Web Platform</span>
+                <span class="platform-pill">Astro 5 + React</span>
+                <span class="platform-pill">Play! Pokémon OTS</span>
+                <span class="platform-pill">Chile · Brazil · Mexico · Peru · Argentina</span>
+              </div>
+
+              <div class="flagship-actions">
+                <a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener" class="btn btn-crimson">Open LatAm VGC Hub</a>
+                <a href="https://latam-vgc-hub.canolabs.dev/calendar" target="_blank" rel="noopener" class="btn btn-secondary">Calendar</a>
+                <a href="https://latam-vgc-hub.canolabs.dev/teamsheet" target="_blank" rel="noopener" class="btn btn-secondary">OTS generator</a>
+              </div>
+            </div>
+
+            <div class="flagship-stage">
+              <div class="hub-modules-board">
+                <div class="hub-modules-header">
+                  <span>What's inside</span>
+                  <span class="mono-data">latam-vgc-hub</span>
+                </div>
+                <ul class="hub-modules-list">
+                  <li>
+                    <span class="hub-module-name">Event Calendar</span>
+                    <span class="hub-module-meta">CL · BR · MX · PE · AR</span>
+                  </li>
+                  <li>
+                    <span class="hub-module-name">CP &amp; Kicker Calc</span>
+                    <span class="hub-module-meta">Play! Pokémon rules</span>
+                  </li>
+                  <li>
+                    <span class="hub-module-name">OTS Export</span>
+                    <span class="hub-module-meta">Showdown to PDF</span>
+                  </li>
+                  <li>
+                    <span class="hub-module-name">TO Portal</span>
+                    <span class="hub-module-meta">Organizer tools</span>
+                  </li>
+                </ul>
+              </div>
+              <p class="stage-caption">latam-vgc-hub.canolabs.dev</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- CONTENT & MEDIA -->
+        <div class="labs-block" id="vgc-minute">
+          <h3 class="labs-heading">Also by me</h3>
+          <div class="labs-list">
+            <article class="labs-row">
+              <div class="labs-row-identity">
+                <span class="product-category category-labs">Short-form</span>
+                <h4 class="labs-row-title">VGC Minute</h4>
+              </div>
+              <p class="labs-row-desc">
+                60-second Pokémon Champions damage and matchup breakdowns powered by my own calculator pipeline — real rolls, SP spreads, and format interactions. Find it as <strong class="mono-data">@vgc.minute</strong> on YouTube, TikTok, and Instagram.
+              </p>
+              <div class="labs-row-actions">
+                <a href="https://www.youtube.com/channel/UCl0KfNk3aWwTyr3r7h1ef_A/videos" target="_blank" rel="noopener" class="platform-pill">YouTube · @vgc.minute ↗</a>
+                <a href="https://www.tiktok.com/@vgc.minute" target="_blank" rel="noopener" class="platform-pill">TikTok · @vgc.minute ↗</a>
+                <a href="https://www.instagram.com/vgc.minute" target="_blank" rel="noopener" class="platform-pill">Instagram · @vgc.minute ↗</a>
+              </div>
+            </article>
           </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CORE STANDARDS SECTION -->
-  <section class="section values-section" id="standards">
-    <div class="container">
-      <div class="section-header-center">
-        <span class="section-label">Engineering Principles</span>
-        <h2>Built by Competitors, for Competitors</h2>
-        <p>Our software is guided by the real-world demands of high-stakes competitive matches and live event organizing.</p>
-      </div>
-
-      <div class="values-grid">
-        <div class="value-card">
-          <div class="value-icon">📐</div>
-          <h3>Mathematical Precision</h3>
-          <p>
-            From Champions 66 SP formulas to official Play! Pokémon CP kicker tables, our calculations are verified directly against tournament rules.
-          </p>
-        </div>
-
-        <div class="value-card">
-          <div class="value-icon">📵</div>
-          <h3>Offline-First Architecture</h3>
-          <p>
-            Convention centers and tournament halls notoriously suffer from cellular congestion. Our native mobile tools function 100% offline.
-          </p>
-        </div>
-
-        <div class="value-card">
-          <div class="value-icon">⚡</div>
-          <h3>Zero Bloat & Fast Flow</h3>
-          <p>
-            Battle and turn timers are unforgiving. We prioritize instant clipboard imports, lightweight assets, and keyboard shortcuts over heavy UI fluff.
-          </p>
-        </div>
-
-        <div class="value-card">
-          <div class="value-icon">🤝</div>
-          <h3>Community Infrastructure</h3>
-          <p>
-            We collaborate directly with Latin American Tournament Organizers and top trainers to build public utilities that strengthen the local circuit.
-          </p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- GUIDES & KNOWLEDGE BASE SECTION -->
-  <section class="section guides-home-section" id="guides">
-    <div class="container">
-      <div class="section-header-center">
-        <span class="section-label">Knowledge Base</span>
-        <h2>Format Guides & Theorycrafting</h2>
-        <p>In-depth technical guides explaining mechanics, stat distributions, and competitive math.</p>
-      </div>
-
-      <div class="guides-grid">
-        <a href="guides/stat-points-guide/" class="guide-card-home">
-          <span>Mechanics</span>
-          <h3>Stat Points (SP) Optimization</h3>
-          <p>Learn how the 66 SP budget functions in Pokémon Champions and how to allocate stat points efficiently across bulk and speed tiers.</p>
-          <div class="read-more">Read Guide →</div>
-        </a>
-
-        <a href="guides/double-targeting-guide/" class="guide-card-home">
-          <span>Battle Math</span>
-          <h3>Double-Targeting KO Probability</h3>
-          <p>Understand how multi-slot attacks combine against a single defender and how damage roll distributions impact your win condition.</p>
-          <div class="read-more">Read Guide →</div>
-        </a>
-
-        <a href="guides/mega-evolution-guide/" class="guide-card-home">
-          <span>Mechanics</span>
-          <h3>Mega Evolution Stat Dynamics</h3>
-          <p>A breakdown of base stat shifts, ability changes, and speed tier adjustments upon Mega Evolving in competitive play.</p>
-          <div class="read-more">Read Guide →</div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT & CONTACT SECTION -->
-  <section class="section about-contact-section" id="about">
-    <div class="container">
-      <div class="about-contact-grid">
-        <!-- About Card -->
-        <div class="about-card">
-          <h2>About Cano Labs</h2>
-          <p>
-            <strong>Cano Labs</strong> is an independent software studio founded by competitive Pokémon players and software engineers.
-          </p>
-          <p>
-            Our mission is to empower competitive gaming communities with fast, accurate, and resilient software. Whether you are running damage calculations during a regional match or organizing a local Premier Challenge, our tools are built to make your tournament experience seamless.
-          </p>
-          <p style="margin-top: 1rem;">
-            <a href="about/" style="color: var(--color-primary); font-weight: 600; text-decoration: none;">Learn more about our team and mission →</a>
-          </p>
+    <!-- HOW I BUILD SECTION -->
+    <section class="standards-band" id="standards">
+      <div class="container">
+        <div class="section-header-left">
+          <h2>How I build these</h2>
+          <p>A few habits I stick to so these tools actually hold up during a real tournament weekend.</p>
         </div>
 
-        <!-- Contact Card -->
-        <div class="contact-card">
+        <div class="standards-grid">
+          <div class="standard-item">
+            <h3>Accurate math</h3>
+            <p>
+              From Champions 66 SP formulas to Play! Pokémon CP kicker tables, I verify the math directly against tournament rules.
+            </p>
+          </div>
+
+          <div class="standard-item">
+            <h3>Works offline</h3>
+            <p>
+              Convention halls almost always have rough cell reception, so the mobile apps keep their data local and run 100% offline.
+            </p>
+          </div>
+
+          <div class="standard-item">
+            <h3>Fast, no fluff</h3>
+            <p>
+              Turn timers are short. I care about instant clipboard imports, lightweight pages, and getting to the answer in a few taps.
+            </p>
+          </div>
+
+          <div class="standard-item">
+            <h3>Built with the scene</h3>
+            <p>
+              I talk directly with Latin American TOs and players to build public tools that make local events easier to find and run.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GUIDES & NOTES SHELF -->
+    <section class="guides-home-section" id="guides">
+      <div class="container">
+        <div class="guides-header-row">
           <div>
-            <h2>Get in Touch</h2>
-            <p>
-              Have a feature request, bug report, or want to partner on a tournament collaboration in Latin America?
-            </p>
-            <p>
-              We actively maintain our software and welcome feedback from competitors and organizers.
+            <h2>Guides &amp; notes</h2>
+            <p>Deep dives I wrote on Champions mechanics, stat spreads, and damage math.</p>
+          </div>
+          <a href="guides/" class="btn btn-secondary">All guides</a>
+        </div>
+
+        <div class="guides-shelf">
+          <a href="guides/stat-points-guide/" class="guide-card-home">
+            <span class="guide-card-topic">Mechanics</span>
+            <h3>Stat Points (SP) Optimization</h3>
+            <p>How the 66 SP budget works in Pokémon Champions and how to split points across bulk and speed tiers without wasting stats.</p>
+            <div class="read-more">Read guide</div>
+          </a>
+
+          <a href="guides/double-targeting-guide/" class="guide-card-home">
+            <span class="guide-card-topic">Battle math</span>
+            <h3>Double-Targeting KO Probability</h3>
+            <p>How multi-slot attacks combine against one target and how damage roll spreads change your win condition.</p>
+            <div class="read-more">Read guide</div>
+          </a>
+
+          <a href="guides/mega-evolution-guide/" class="guide-card-home">
+            <span class="guide-card-topic">Mechanics</span>
+            <h3>Mega Evolution Stat Dynamics</h3>
+            <p>A breakdown of base stat shifts, ability swaps, and speed tier changes when Mega Evolving in battle.</p>
+            <div class="read-more">Read guide</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & CONTACT BAND -->
+    <section class="about-contact-section" id="about">
+      <div class="container">
+        <div class="about-contact-grid">
+          <div class="about-card">
+            <div>
+              <h2>Who's behind Cano Labs</h2>
+              <p>
+                <strong>Cano Labs</strong> is my personal corner for shipping competitive Pokémon tools. I'm a software engineer and VGC player building the utilities I wish existed when prepping for regionals or playing local events.
+              </p>
+              <p>
+                Everything here is indie-built, maintained in my spare time, and shaped by feedback from players and organizers.
+              </p>
+            </div>
+            <p style="margin-top: 1rem;">
+              <a href="about/" class="inline-link">More about me and what I'm building</a>
             </p>
           </div>
-          <div class="contact-email-wrapper">
-            <a href="mailto:cano.labs.dev@gmail.com" class="contact-email-box">
-              <span class="contact-email-icon">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                  <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-                </svg>
-              </span>
-              cano.labs.dev@gmail.com
-            </a>
+
+          <div class="contact-card">
+            <div>
+              <h2>Say hi</h2>
+              <p>
+                Spotted a weird damage roll, have a feature idea, or running a tournament in Latin America? Drop me an email — I read everything.
+              </p>
+            </div>
+            <div class="contact-email-wrapper">
+              <a href="mailto:cano.labs.dev@gmail.com" class="contact-email-box">
+                <span class="contact-email-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                  </svg>
+                </span>
+                cano.labs.dev@gmail.com
+              </a>
+              <a href="contact/" class="btn btn-secondary">Contact page</a>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-logo">
-        <span style="color: var(--color-primary);">Cano Labs</span> · Competitive Pokémon Software
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span>Cano Labs</span> · Indie Pokémon tools
+        </div>
+        <ul class="footer-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="calculator/">Damage Calculator</a></li>
+          <li><a href="https://metadata.canolabs.dev" target="_blank" rel="noopener">Metadata</a></li>
+          <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub</a></li>
+          <li><a href="guides/">Guides</a></li>
+          <li><a href="about/">About</a></li>
+          <li><a href="contact/">Contact</a></li>
+          <li><a href="terms/">Terms</a></li>
+          <li><a href="privacy/">Privacy</a></li>
+          <li><button type="button" class="footer-cookie-btn" data-cookie-settings>Cookie Settings</button></li>
+        </ul>
       </div>
-      <ul class="footer-links">
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="calculator/">Damage Calculator</a></li>
-        <li><a href="https://latam-vgc-hub.canolabs.dev" target="_blank" rel="noopener">LatAm VGC Hub</a></li>
-        <li><a href="guides/">Guides</a></li>
-        <li><a href="about/">About Us</a></li>
-        <li><a href="contact/">Contact</a></li>
-        <li><a href="terms/">Terms of Service</a></li>
-        <li><a href="privacy/">Privacy Policy</a></li>
-        <li><button type="button" class="footer-cookie-btn" data-cookie-settings>Cookie Settings</button></li>
-      </ul>
       <p class="footer-disclaimer">
         Disclaimer: Cano Labs tools are unofficial and not affiliated with, endorsed, sponsored, or specifically approved by Nintendo, Game Freak, or The Pokémon Company. Pokémon and Pokémon character names are trademarks of Nintendo.
       </p>
